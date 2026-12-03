@@ -25,6 +25,27 @@ function gtag_report_conversion(url) {
   return false;
 }
 </script>
+  <script>
+document.addEventListener('click', function (event) {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+
+  const href = link.getAttribute('href');
+  const isContactLink =
+    href.startsWith('mailto:') ||
+    /^https:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//i.test(href);
+
+  if (isContactLink) {
+    gtag_report_conversion();
+  }
+});
+
+document.addEventListener('submit', function (event) {
+  if (event.target.id === 'contactForm') {
+    gtag_report_conversion();
+  }
+}, true);
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Esnayi İbrahimli Şüküroğlu | Türkçe Klinik Psikolog & Psikoterapist – Berlin & Online</title>

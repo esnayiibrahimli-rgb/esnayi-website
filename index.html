@@ -9,6 +9,22 @@
   gtag('js', new Date());
   gtag('config', 'AW-18609115741');
 </script>
+  <!-- Event snippet for İletişim tıklaması conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18609115741/z0NYCLHS-8MdEN2kwqlF',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Esnayi İbrahimli Şüküroğlu | Türkçe Klinik Psikolog & Psikoterapist – Berlin & Online</title>

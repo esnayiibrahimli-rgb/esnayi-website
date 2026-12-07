@@ -1045,16 +1045,14 @@
           <input type="tel" id="cf-phone" name="phone" maxlength="50" autocomplete="tel">
         </div>
         <div class="form-row">
-          <label for="cf-message">Your Message</label>
-          <textarea id="cf-message" name="message" rows="5" required maxlength="5000"></textarea>
+          <label for="cf-message">Your Message (optional)</label>
+          <textarea id="cf-message" name="message" rows="5" maxlength="5000"></textarea>
         </div>
         <div class="hp-field" aria-hidden="true">
           <label for="cf-website">Your website</label>
           <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
         </div>
-        <!-- TODO: replace with the real Cloudflare Turnstile site key; this is
-             Cloudflare's public "always passes" test key used as a placeholder. -->
-        <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="light"></div>
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGkUBmtQsuzB8ZyA" data-theme="light"></div>
         <button type="submit" class="btn-primary">Send</button>
         <p id="cf-status" class="form-status" hidden></p>
         <p class="form-note">Your message is sent directly from this page; no separate email app will open.</p>

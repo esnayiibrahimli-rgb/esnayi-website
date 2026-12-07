@@ -1204,8 +1204,8 @@
 
       cfStatus.hidden = true;
 
-      if(!name || !email || !message){
-        cfShowStatus('error', 'Please fill in your name, email and message.');
+      if(!name || !email){
+        cfShowStatus('error', 'Please fill in your name and email.');
         return;
       }
       if(!turnstileToken){

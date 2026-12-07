@@ -81,7 +81,7 @@ async function handleContact(request, env) {
   if (phone.length > 50) {
     return jsonResponse({ ok: false, error: 'invalid_phone' }, 400);
   }
-  if (message.length < 5 || message.length > 5000) {
+  if (message.length > 5000) {
     return jsonResponse({ ok: false, error: 'invalid_message' }, 400);
   }
   if (!turnstileToken) {
@@ -145,7 +145,7 @@ async function sendViaBrevo({ name, email, phone, message }, env) {
     `Telefon: ${phone || '-'}`,
     '',
     'Mesaj:',
-    message,
+    message || '(mesaj yazılmadı)',
   ].join('\n');
 
   const payload = {

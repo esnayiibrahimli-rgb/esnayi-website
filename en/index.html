@@ -537,7 +537,16 @@
   .form-row input:focus, .form-row textarea:focus{ border-color:var(--accent); }
   .form-row input::placeholder, .form-row textarea::placeholder{ color:var(--text-faint); }
   .contact-form button{ border:none; cursor:pointer; font-family:var(--font-body); }
+  .contact-form button:disabled{ opacity:0.55; cursor:not-allowed; transform:none !important; box-shadow:none !important; }
   .form-note{ font-size:12.5px; color:var(--text-faint); margin-top:14px; }
+  .hp-field{ position:absolute; left:-9999px; top:-9999px; width:0; height:0; overflow:hidden; }
+  .form-status{
+    margin:18px 0 0; padding:14px 16px; border-radius:4px; font-size:14px; line-height:1.6;
+    border-left:3px solid var(--accent-deep); background:var(--bg-panel);
+  }
+  .form-status.success{ border-left-color:#3f7a4d; }
+  .form-status.error{ border-left-color:#b3261e; }
+  .cf-turnstile{ margin-bottom:20px; }
 
   /* ---------- FOOTER ---------- */
   footer{ background:#25394a; padding:64px 0 0; }
@@ -643,6 +652,7 @@
   .mobile-panel a{ font-family:var(--font-display); font-size:26px; }
   .mobile-panel .close-btn{ position:absolute; top:24px; right:28px; background:none; border:none; color:var(--text); font-size:26px; cursor:pointer; }
 </style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -1021,25 +1031,33 @@
     <div class="contact-form-wrap">
       <h3>Application Form</h3>
       <p class="form-note" style="margin-top:-10px; margin-bottom:24px;">You will receive a response to your request as soon as possible.</p>
-      <form id="contactForm" class="contact-form">
+      <form id="contactForm" class="contact-form" novalidate>
         <div class="form-row">
           <label for="cf-name">Full Name</label>
-          <input type="text" id="cf-name" name="name" required>
+          <input type="text" id="cf-name" name="name" required maxlength="200" autocomplete="name">
         </div>
         <div class="form-row">
           <label for="cf-email">Email</label>
-          <input type="email" id="cf-email" name="email" required>
+          <input type="email" id="cf-email" name="email" required maxlength="320" autocomplete="email">
         </div>
         <div class="form-row">
           <label for="cf-phone">Phone (optional)</label>
-          <input type="tel" id="cf-phone" name="phone">
+          <input type="tel" id="cf-phone" name="phone" maxlength="50" autocomplete="tel">
         </div>
         <div class="form-row">
           <label for="cf-message">Your Message</label>
-          <textarea id="cf-message" name="message" rows="5" required></textarea>
+          <textarea id="cf-message" name="message" rows="5" required maxlength="5000"></textarea>
         </div>
+        <div class="hp-field" aria-hidden="true">
+          <label for="cf-website">Your website</label>
+          <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <!-- TODO: replace with the real Cloudflare Turnstile site key; this is
+             Cloudflare's public "always passes" test key used as a placeholder. -->
+        <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="light"></div>
         <button type="submit" class="btn-primary">Send</button>
-        <p class="form-note">When you press Send, your email app will open with your information pre-filled.</p>
+        <p id="cf-status" class="form-status" hidden></p>
+        <p class="form-note">Your message is sent directly from this page; no separate email app will open.</p>
       </form>
     </div>
   </div>
@@ -1146,25 +1164,92 @@
   /* ---------- contact form ---------- */
   const contactForm = document.getElementById('contactForm');
   if(contactForm){
+    const cfSubmitBtn = contactForm.querySelector('button[type="submit"]');
+    const cfStatus = document.getElementById('cf-status');
+    const cfLoadedAt = Date.now();
+    let cfSubmitting = false;
+
+    const CF_ERROR_MESSAGES = {
+      invalid_name: 'Please enter your full name.',
+      invalid_email: 'Please enter a valid email address.',
+      invalid_phone: 'The phone number entered looks too long.',
+      invalid_message: 'Please write a short message.',
+      captcha_missing: 'Please wait for the verification box to load and try again.',
+      captcha_failed: 'The robot verification failed. Please try again.',
+      send_failed: 'Your message could not be sent.',
+      server_error: 'An unexpected server error occurred.'
+    };
+
+    function cfShowStatus(kind, text){
+      cfStatus.hidden = false;
+      cfStatus.className = 'form-status ' + kind;
+      cfStatus.textContent = text;
+    }
+
+    function cfResetTurnstile(){
+      if (window.turnstile && typeof window.turnstile.reset === 'function') {
+        try { window.turnstile.reset(); } catch(err){ /* no-op */ }
+      }
+    }
+
     contactForm.addEventListener('submit', function(e){
       e.preventDefault();
+      if (cfSubmitting) return;
+
       const name = document.getElementById('cf-name').value.trim();
       const email = document.getElementById('cf-email').value.trim();
       const phone = document.getElementById('cf-phone').value.trim();
       const message = document.getElementById('cf-message').value.trim();
+      const website = document.getElementById('cf-website').value; // honeypot, should stay empty
+      const turnstileField = contactForm.querySelector('[name="cf-turnstile-response"]');
+      const turnstileToken = turnstileField ? turnstileField.value : '';
 
-      const subject = 'Website inquiry — ' + name;
-      const bodyLines = [
-        'Full Name: ' + name,
-        'Email: ' + email,
-        'Phone: ' + (phone || '-'),
-        '',
-        'Message:',
-        message
-      ];
-      const body = bodyLines.join('\n');
-      const mailtoLink = 'mailto:info@esnayiibrahimli.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      window.location.href = mailtoLink;
+      cfStatus.hidden = true;
+
+      if(!name || !email || !message){
+        cfShowStatus('error', 'Please fill in your name, email and message.');
+        return;
+      }
+      if(!turnstileToken){
+        cfShowStatus('error', CF_ERROR_MESSAGES.captcha_missing);
+        return;
+      }
+
+      cfSubmitting = true;
+      cfSubmitBtn.disabled = true;
+      const cfOriginalLabel = cfSubmitBtn.textContent;
+      cfSubmitBtn.textContent = 'Sending…';
+
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, phone, message, website, ts: cfLoadedAt, turnstileToken })
+      })
+      .then(function(res){
+        return res.json().catch(function(){ return {}; }).then(function(payload){
+          return { httpOk: res.ok, payload: payload };
+        });
+      })
+      .then(function(result){
+        if(result.httpOk && result.payload && result.payload.ok){
+          contactForm.hidden = true;
+          cfShowStatus('success', 'Your request has been sent. We will get back to you as soon as possible.');
+          return;
+        }
+        const code = result.payload && result.payload.error;
+        cfSubmitting = false;
+        cfSubmitBtn.disabled = false;
+        cfSubmitBtn.textContent = cfOriginalLabel;
+        cfResetTurnstile();
+        cfShowStatus('error', (code && CF_ERROR_MESSAGES[code]) || 'Your message could not be sent. Please try again.');
+      })
+      .catch(function(){
+        cfSubmitting = false;
+        cfSubmitBtn.disabled = false;
+        cfSubmitBtn.textContent = cfOriginalLabel;
+        cfResetTurnstile();
+        cfShowStatus('error', 'A connection problem prevented sending. Please try again, or reach out via WhatsApp / email.');
+      });
     });
   }
 </script>

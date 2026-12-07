@@ -40,12 +40,11 @@ document.addEventListener('click', function (event) {
   }
 });
 
-document.addEventListener('submit', function (event) {
-  if (event.target.id === 'contactForm') {
-    gtag_report_conversion();
-  }
-}, true);
+/* Not: iletişim formunun dönüşüm sinyali artık burada değil — sadece
+   sunucu (Cloudflare Worker) başvuruyu başarıyla aldığını doğruladığında,
+   sayfa altındaki form gönderim kodu içinden tetikleniyor. */
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Esnayi İbrahimli Şüküroğlu | Türkçe Klinik Psikolog & Psikoterapist – Berlin & Online</title>
@@ -581,7 +580,16 @@ document.addEventListener('submit', function (event) {
   .form-row input:focus, .form-row textarea:focus{ border-color:var(--accent); }
   .form-row input::placeholder, .form-row textarea::placeholder{ color:var(--text-faint); }
   .contact-form button{ border:none; cursor:pointer; font-family:var(--font-body); }
+  .contact-form button:disabled{ opacity:0.55; cursor:not-allowed; transform:none !important; box-shadow:none !important; }
   .form-note{ font-size:12.5px; color:var(--text-faint); margin-top:14px; }
+  .hp-field{ position:absolute; left:-9999px; top:-9999px; width:0; height:0; overflow:hidden; }
+  .form-status{
+    margin:18px 0 0; padding:14px 16px; border-radius:4px; font-size:14px; line-height:1.6;
+    border-left:3px solid var(--accent-deep); background:var(--bg-panel);
+  }
+  .form-status.success{ border-left-color:#3f7a4d; }
+  .form-status.error{ border-left-color:#b3261e; }
+  .cf-turnstile{ margin-bottom:20px; }
 
   /* ---------- FOOTER ---------- */
   footer{ background:#25394a; padding:64px 0 0; }
@@ -1124,25 +1132,33 @@ document.addEventListener('submit', function (event) {
     <div class="contact-form-wrap">
       <h3>Başvuru Formu</h3>
       <p class="form-note" style="margin-top:-10px; margin-bottom:24px;">En kısa sürede talebinizle ilgili geri dönüş sağlanacaktır.</p>
-      <form id="contactForm" class="contact-form">
+      <form id="contactForm" class="contact-form" novalidate>
         <div class="form-row">
           <label for="cf-name">Ad Soyad</label>
-          <input type="text" id="cf-name" name="name" required>
+          <input type="text" id="cf-name" name="name" required maxlength="200" autocomplete="name">
         </div>
         <div class="form-row">
           <label for="cf-email">E-posta</label>
-          <input type="email" id="cf-email" name="email" required>
+          <input type="email" id="cf-email" name="email" required maxlength="320" autocomplete="email">
         </div>
         <div class="form-row">
           <label for="cf-phone">Telefon (opsiyonel)</label>
-          <input type="tel" id="cf-phone" name="phone">
+          <input type="tel" id="cf-phone" name="phone" maxlength="50" autocomplete="tel">
         </div>
         <div class="form-row">
           <label for="cf-message">Mesajınız</label>
-          <textarea id="cf-message" name="message" rows="5" required></textarea>
+          <textarea id="cf-message" name="message" rows="5" required maxlength="5000"></textarea>
         </div>
+        <div class="hp-field" aria-hidden="true">
+          <label for="cf-website">Web siteniz</label>
+          <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <!-- TODO: Cloudflare Turnstile gerçek site key'i eklenene kadar
+             Cloudflare'in herkese açık "always passes" test anahtarı kullanılıyor. -->
+        <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA" data-theme="light"></div>
         <button type="submit" class="btn-primary">Gönder</button>
-        <p class="form-note">Gönder'e bastığınızda e-posta uygulamanız, bilgileriniz otomatik doldurulmuş şekilde açılacaktır.</p>
+        <p id="cf-status" class="form-status" hidden></p>
+        <p class="form-note">Form bilgileriniz doğrudan tarafıma iletilir; ayrı bir e-posta uygulaması açılmaz.</p>
       </form>
     </div>
   </div>
@@ -1159,7 +1175,7 @@ document.addEventListener('submit', function (event) {
 
       <h3 style="text-align:left; margin-top:32px;">İşlenen Kişisel Veriler</h3>
       <p>Web sitesi üzerinden benimle iletişime geçmeniz halinde ad-soyad, e-posta adresi, telefon numarası ve tarafınızca iletilen mesaj içeriği gibi kişisel verileriniz işlenebilir.</p>
-      <p>Web sitesindeki iletişim formu herhangi bir veri tabanına doğrudan kayıt yapmamakta; formda girilen bilgiler kullanıcının e-posta uygulaması aracılığıyla iletilmektedir.</p>
+      <p>İletişim formu, ayrı bir e-posta uygulaması açmadan doğrudan site üzerinden gönderilir. Form bilgileriniz, sitenin barındırıldığı Cloudflare altyapısı üzerinden işlenip e-posta gönderim hizmeti sağlayan Brevo aracılığıyla tarafıma e-posta olarak iletilir; bilgileriniz ayrı bir veri tabanında saklanmaz. Spam ve kötüye kullanımı önlemek amacıyla form gönderimleri Cloudflare Turnstile ile doğrulanır; bu doğrulama sırasında IP adresiniz gibi teknik veriler Cloudflare tarafından işlenebilir.</p>
 
       <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin İşlenme Amaçları</h3>
       <p>Kişisel verileriniz;</p>
@@ -1176,6 +1192,7 @@ document.addEventListener('submit', function (event) {
 
       <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin Aktarılması</h3>
       <p>Kişisel verileriniz, yasal bir zorunluluk bulunmadıkça üçüncü kişilerle paylaşılmaz.</p>
+      <p>İletişim formu üzerinden ilettiğiniz bilgiler; e-posta gönderimini sağlamak amacıyla Brevo (Sendinblue S.A.) hizmetine, spam koruması amacıyla ise yalnızca doğrulama jetonu ve IP adresi gibi teknik veriler Cloudflare, Inc. hizmetine aktarılır. Bu hizmet sağlayıcılar, yalnızca belirtilen teknik amaçlarla ve tarafımca verilen talimatlar doğrultusunda veri işleyen (veri işleyen sıfatıyla hareket eden) hizmet sağlayıcılardır.</p>
       <p>WhatsApp, e-posta veya diğer üçüncü taraf iletişim hizmetlerinin kullanılması halinde, ilgili hizmet sağlayıcılarının kendi gizlilik ve veri işleme politikaları geçerli olabilir.</p>
 
       <h3 style="text-align:left; margin-top:32px;">Saklama Süresi</h3>
@@ -1188,7 +1205,7 @@ document.addEventListener('submit', function (event) {
       <h3 style="text-align:left; margin-top:32px;">Üçüncü Taraf Bağlantıları</h3>
       <p>Web sitesinde WhatsApp, Instagram ve LinkedIn gibi üçüncü taraf platformlara yönlendiren bağlantılar bulunabilir. Bu bağlantılar üzerinden ilgili platformlara geçiş yapılması halinde, söz konusu platformların kendi gizlilik politikaları geçerlidir.</p>
 
-      <p style="margin-top:32px; font-size:13px; color:var(--text-faint);">Son güncelleme: Ağustos 2026</p>
+      <p style="margin-top:32px; font-size:13px; color:var(--text-faint);">Son güncelleme: Aralık 2026</p>
     </div>
   </div>
 </section>
@@ -1328,25 +1345,97 @@ document.addEventListener('submit', function (event) {
   /* ---------- contact form ---------- */
   const contactForm = document.getElementById('contactForm');
   if(contactForm){
+    const cfSubmitBtn = contactForm.querySelector('button[type="submit"]');
+    const cfStatus = document.getElementById('cf-status');
+    const cfLoadedAt = Date.now();
+    let cfSubmitting = false;
+    let cfConversionFired = false;
+
+    const CF_ERROR_MESSAGES = {
+      invalid_name: 'Lütfen adınızı ve soyadınızı eksiksiz girin.',
+      invalid_email: 'Lütfen geçerli bir e-posta adresi girin.',
+      invalid_phone: 'Girilen telefon numarası çok uzun görünüyor.',
+      invalid_message: 'Lütfen birkaç cümlelik bir mesaj yazın.',
+      captcha_missing: 'Doğrulama kutucuğunun yüklenmesini bekleyip tekrar deneyin.',
+      captcha_failed: 'Robot doğrulaması başarısız oldu. Lütfen tekrar deneyin.',
+      send_failed: 'Mesajınız gönderilemedi.',
+      server_error: 'Beklenmeyen bir sunucu hatası oluştu.'
+    };
+
+    function cfShowStatus(kind, text){
+      cfStatus.hidden = false;
+      cfStatus.className = 'form-status ' + kind;
+      cfStatus.textContent = text;
+    }
+
+    function cfResetTurnstile(){
+      if (window.turnstile && typeof window.turnstile.reset === 'function') {
+        try { window.turnstile.reset(); } catch(err){ /* no-op */ }
+      }
+    }
+
     contactForm.addEventListener('submit', function(e){
       e.preventDefault();
+      if (cfSubmitting) return;
+
       const name = document.getElementById('cf-name').value.trim();
       const email = document.getElementById('cf-email').value.trim();
       const phone = document.getElementById('cf-phone').value.trim();
       const message = document.getElementById('cf-message').value.trim();
+      const website = document.getElementById('cf-website').value; // honeypot, should stay empty
+      const turnstileField = contactForm.querySelector('[name="cf-turnstile-response"]');
+      const turnstileToken = turnstileField ? turnstileField.value : '';
 
-      const subject = 'Web sitesi üzerinden başvuru — ' + name;
-      const bodyLines = [
-        'Ad Soyad: ' + name,
-        'E-posta: ' + email,
-        'Telefon: ' + (phone || '-'),
-        '',
-        'Mesaj:',
-        message
-      ];
-      const body = bodyLines.join('\n');
-      const mailtoLink = 'mailto:info@esnayiibrahimli.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      window.location.href = mailtoLink;
+      cfStatus.hidden = true;
+
+      if(!name || !email || !message){
+        cfShowStatus('error', 'Lütfen ad soyad, e-posta ve mesaj alanlarını doldurun.');
+        return;
+      }
+      if(!turnstileToken){
+        cfShowStatus('error', CF_ERROR_MESSAGES.captcha_missing);
+        return;
+      }
+
+      cfSubmitting = true;
+      cfSubmitBtn.disabled = true;
+      const cfOriginalLabel = cfSubmitBtn.textContent;
+      cfSubmitBtn.textContent = 'Gönderiliyor…';
+
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, phone, message, website, ts: cfLoadedAt, turnstileToken })
+      })
+      .then(function(res){
+        return res.json().catch(function(){ return {}; }).then(function(payload){
+          return { httpOk: res.ok, payload: payload };
+        });
+      })
+      .then(function(result){
+        if(result.httpOk && result.payload && result.payload.ok){
+          contactForm.hidden = true;
+          cfShowStatus('success', 'Randevu talebiniz iletildi. En kısa sürede sizinle iletişime geçeceğim.');
+          if(!cfConversionFired){
+            cfConversionFired = true;
+            gtag_report_conversion();
+          }
+          return;
+        }
+        const code = result.payload && result.payload.error;
+        cfSubmitting = false;
+        cfSubmitBtn.disabled = false;
+        cfSubmitBtn.textContent = cfOriginalLabel;
+        cfResetTurnstile();
+        cfShowStatus('error', (code && CF_ERROR_MESSAGES[code]) || 'Mesajınız gönderilemedi. Lütfen tekrar deneyin.');
+      })
+      .catch(function(){
+        cfSubmitting = false;
+        cfSubmitBtn.disabled = false;
+        cfSubmitBtn.textContent = cfOriginalLabel;
+        cfResetTurnstile();
+        cfShowStatus('error', 'Bağlantı sorunu nedeniyle gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp / e-posta ile ulaşın.');
+      });
     });
   }
 </script>

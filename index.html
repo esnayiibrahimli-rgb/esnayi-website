@@ -1386,8 +1386,8 @@ document.addEventListener('click', function (event) {
 
       cfStatus.hidden = true;
 
-      if(!name || !email || !message){
-        cfShowStatus('error', 'Lütfen ad soyad, e-posta ve mesaj alanlarını doldurun.');
+      if(!name || !email){
+        cfShowStatus('error', 'Lütfen ad soyad ve e-posta alanlarını doldurun.');
         return;
       }
       if(!turnstileToken){

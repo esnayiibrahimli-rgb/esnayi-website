@@ -173,8 +173,8 @@ document.addEventListener('click', function (event) {
 
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=pages1">
-<script defer src="/assets/site.js?v=pages1"></script>
+<link rel="stylesheet" href="/assets/site.css?v=studio2">
+<script defer src="/assets/site.js?v=studio2"></script>
 <noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
 <script type="application/json" id="legacy-routes">{"ana-sayfa": "/", "hakkimda": "/hakkimda/", "online-terapi": "/online-terapi/", "calisma-alanlarim": "/calisma-alanlarim/", "hizmetler": "/hizmetler/", "iletisim": "/iletisim/", "blog": "/blog/", "kvkk": "/kvkk/", "impressum": "/impressum/", "etkinlikler": "/hizmetler/#etkinlikler"}</script>
 </head>
@@ -208,14 +208,13 @@ document.addEventListener('click', function (event) {
   <nav aria-label="Ana menü">
     <a aria-current="page" href="/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
     <div class="nav-links">
-      <a aria-current="page" href="/">Ana Sayfa</a>
       <a href="/hakkimda/">Hakkımda</a>
       <a href="/online-terapi/">Online Terapi</a>
       <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
       <a href="/hizmetler/">Hizmetler</a>
-      <a href="/blog/">Blog</a>
+      <a href="/sik-sorulan-sorular/">SSS</a>
     </div>
-    <a href="/iletisim/" class="nav-cta">Randevu Talebi</a>
+    <a href="/iletisim/" class="nav-cta">Randevu talep et</a>
     <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
   </nav>
 </header>
@@ -227,25 +226,21 @@ document.addEventListener('click', function (event) {
   <a href="/online-terapi/">Online Terapi</a>
   <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
   <a href="/hizmetler/">Hizmetler</a>
+  <a href="/sik-sorulan-sorular/">SSS</a>
   <a href="/blog/">Blog</a>
   <a href="/iletisim/">İletişim</a>
 </dialog>
 <main id="content" tabindex="-1">
 <section class="hero page-section active" id="ana-sayfa">
-  <svg class="hero-art" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <ellipse cx="230" cy="230" rx="150" ry="188" style="fill:var(--accent-soft)"></ellipse>
-    <path d="M60 384C70 300 96 158 176 104C230 68 262 108 232 152C200 198 130 208 150 256C168 300 244 292 268 232C292 168 268 84 336 56"
-      style="fill:none; stroke:var(--accent); stroke-width:2; stroke-linecap:round"></path>
-    <circle cx="336" cy="56" r="4" style="fill:var(--accent)"></circle>
-  </svg>
   <div class="wrap hero-inner">
     <div class="hero-text">
       <span class="eyebrow">Klinik Psikolog · Psikoterapist</span>
-      <h1 class="hero-name">Esnayi İbrahimli Şüküroğlu</h1>
+      <h1 class="hero-name">Esnayi İbrahimli <em>Şüküroğlu</em></h1>
       <p class="lead">Berlin merkezli bir klinik psikolog olarak yetişkinlere Türkçe online terapi sunuyorum.</p>
+      <p class="support"><a href="/calisma-alanlarim/">Kaygı, ilişkiler ve kayıp</a> gibi konuları güvenli bir görüntülü görüşmede birlikte ele alabiliriz.</p>
       <div class="hero-actions">
         <a href="/iletisim/" class="btn-primary">Randevu talep et</a>
-        <a href="/hakkimda/" class="btn-ghost">Hakkımda</a>
+        <a href="/online-terapi/" class="btn-ghost">Görüşmeler nasıl ilerliyor?</a>
       </div>
     </div>
     <div class="hero-photo-frame">

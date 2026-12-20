@@ -31,9 +31,9 @@
     if (event.clientX < bounds.left || event.clientX > bounds.right) panel.close();
   });
   panel.onclose = () => toggle.setAttribute('aria-expanded', 'false');
-  matchMedia('(min-width: 1101px)').onchange = e => {
-    if (e.matches && panel.open) panel.close();
-  };
+  new ResizeObserver(() => {
+    if (panel.open && !toggle.offsetWidth) panel.close();
+  }).observe(toggle);
 
   window.addEventListener('pageshow', () => {
     if (panel.open) panel.close();

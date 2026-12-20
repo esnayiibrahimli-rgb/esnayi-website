@@ -187,8 +187,8 @@ document.addEventListener('click', function (event) {
 
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=pages1">
-<script defer src="/assets/site.js?v=pages1"></script>
+<link rel="stylesheet" href="/assets/site.css?v=studio2">
+<script defer src="/assets/site.js?v=studio2"></script>
 <noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
 </head>
 <body>
@@ -221,14 +221,13 @@ document.addEventListener('click', function (event) {
   <nav aria-label="Ana menü">
     <a href="/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
     <div class="nav-links">
-      <a href="/">Ana Sayfa</a>
       <a href="/hakkimda/">Hakkımda</a>
       <a aria-current="page" href="/online-terapi/">Online Terapi</a>
       <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
       <a href="/hizmetler/">Hizmetler</a>
-      <a href="/blog/">Blog</a>
+      <a href="/sik-sorulan-sorular/">SSS</a>
     </div>
-    <a href="/iletisim/" class="nav-cta">Randevu Talebi</a>
+    <a href="/iletisim/" class="nav-cta">Randevu talep et</a>
     <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
   </nav>
 </header>
@@ -240,6 +239,7 @@ document.addEventListener('click', function (event) {
   <a aria-current="page" href="/online-terapi/">Online Terapi</a>
   <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
   <a href="/hizmetler/">Hizmetler</a>
+  <a href="/sik-sorulan-sorular/">SSS</a>
   <a href="/blog/">Blog</a>
   <a href="/iletisim/">İletişim</a>
 </dialog>
@@ -256,35 +256,33 @@ document.addEventListener('click', function (event) {
         <div class="online-point">
           <span class="breath-dot"></span>
           <div>
-            <h4>Güvenli görüntülü görüşme</h4>
+            <h2>Güvenli görüntülü görüşme</h2>
             <p>Seanslar, gizliliğe önem veren bir video görüşme altyapısı üzerinden, önceden belirlenen randevu saatinde gerçekleşir.</p>
           </div>
         </div>
         <div class="online-point">
           <span class="breath-dot"></span>
           <div>
-            <h4>Farklı ülke ve saat dilimleri</h4>
+            <h2>Farklı ülke ve saat dilimleri</h2>
             <p>Türkiye'de veya yurt dışında yaşıyor olmanız fark etmiyor; randevular size uygun saat dilimine göre planlanır.</p>
           </div>
         </div>
         <div class="online-point">
           <span class="breath-dot"></span>
           <div>
-            <h4>Düzenli seans akışı</h4>
+            <h2>Düzenli seans akışı</h2>
             <p>İlk görüşmede ihtiyacınızı birlikte değerlendirir, ardından size uygun sıklıkta düzenli seanslar planlarız.</p>
           </div>
         </div>
         <div class="online-point">
           <span class="breath-dot"></span>
           <div>
-            <h4>Gizlilik</h4>
+            <h2>Gizlilik</h2>
             <p>Görüşmelerin içeriği, mesleki gizlilik ilkeleri çerçevesinde sizinle benim aramda kalır.</p>
           </div>
         </div>
       </div>
-      <div class="about-portrait" style="aspect-ratio:1/1;">
-        <div class="initials">Çevrimiçi<br>Görüşme</div>
-      </div>
+      <img loading="lazy" class="session-photo" src="/assets/images/bireysel-terapi.jpg" alt="">
     </div>
     <div style="text-align:center; margin-top:56px;">
       <a href="/iletisim/" class="btn-primary">Randevu Talebi</a>

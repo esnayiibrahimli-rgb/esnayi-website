@@ -63,7 +63,7 @@ def render(lang):
         return en if lang else tr
     source = (ROOT/'src/templates'/f'{LANG[lang]}.html').read_text(encoding='utf8')
     source = re.sub(r'((?:href|src)=")(?:\.\./)?(assets/|favicon.ico)',r'\1/\2',source)
-    source = source.replace('?v=20261220','?v=pages1')
+    source = source.replace('?v=20261220','?v=studio2')
     header, rest = source.split('<main id="content">')
     body, footer = rest.split('</main>')
     sections = {m[1]:m[0] for m in re.finditer(r'<section [^>]*id="([^"]+)".*?</section>',body,re.S)}
@@ -77,9 +77,9 @@ def render(lang):
     def section(k):
         return sections[PAGES[k][lang]]
 
-    cards = re.findall(r'<div class="service-card">.*?<img [^>]*src="([^"]+)".*?<h3>(.*?)</h3>\s*<p>(.*?)</p>\s*(<a .*?</a>)',section('services'),re.S)
+    cards = re.findall(r'<div class="service-card">.*?<img [^>]*src="([^"]+)".*?<h2>(.*?)</h2>\s*<p>(.*?)</p>\s*(<a .*?</a>)',section('services'),re.S)
     assert len(cards)==3
-    points = re.findall(r'<h4>.*?</h4>\s*<p>(.*?)</p>',section('online'))
+    points = re.findall(r'<h2>.*?</h2>\s*<p>(.*?)</p>',section('online').split('class="online-points"',1)[1])
     assert len(points)==4
     faq = [
         (t('Online terapi hangi dilde ve kimler için?','Who is online therapy for and what language is used?'),re.search(r'<p class="lead">(.*?)</p>',section('home'))[1]),
@@ -123,7 +123,7 @@ def render(lang):
                     content=content.replace('<h2','<h1',1).replace('</h2>','</h1>',1)
             if k=='services':
                 for service,(_,name,_,_) in zip(SERVICES,cards):
-                    content=content.replace(f'<h3>{name}</h3>',f'<h3><a href="{route(service,lang)}">{name}</a></h3>')
+                    content=content.replace(f'<h2>{name}</h2>',f'<h2><a href="{route(service,lang)}">{name}</a></h2>')
                 page['mainEntity']={'@type':'ItemList','itemListElement':[
                     {'@type':'ListItem','position':i+1,'url':BASE+route(service,lang),'name':unescape(cards[i][1])}
                     for i,service in enumerate(SERVICES)]}
@@ -142,7 +142,7 @@ def render(lang):
                 service={'@id':url+'#service','@type':'Service','name':unescape(name),'description':unescape(summary),'provider':ref,'url':url,'image':BASE+img}
                 page['mainEntity']={'@id':service['@id']}
                 nodes.append(service)
-                content+=f'<p>{summary}</p><img src="{img}" alt="{name}">'
+                content+=f'<p>{summary}</p><img src="{img}" alt="" fetchpriority="high">'
                 if k=='individual':
                     content+=f'<p>{faq[0][1]}</p><h2>{faq[2][0]}</h2><p>{points[2]}</p>{link("areas")}'
                 elif k=='supervision':

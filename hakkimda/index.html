@@ -190,8 +190,8 @@ document.addEventListener('click', function (event) {
 
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=pages1">
-<script defer src="/assets/site.js?v=pages1"></script>
+<link rel="stylesheet" href="/assets/site.css?v=studio2">
+<script defer src="/assets/site.js?v=studio2"></script>
 <noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
 </head>
 <body>
@@ -224,14 +224,13 @@ document.addEventListener('click', function (event) {
   <nav aria-label="Ana menü">
     <a href="/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
     <div class="nav-links">
-      <a href="/">Ana Sayfa</a>
       <a aria-current="page" href="/hakkimda/">Hakkımda</a>
       <a href="/online-terapi/">Online Terapi</a>
       <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
       <a href="/hizmetler/">Hizmetler</a>
-      <a href="/blog/">Blog</a>
+      <a href="/sik-sorulan-sorular/">SSS</a>
     </div>
-    <a href="/iletisim/" class="nav-cta">Randevu Talebi</a>
+    <a href="/iletisim/" class="nav-cta">Randevu talep et</a>
     <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
   </nav>
 </header>
@@ -243,6 +242,7 @@ document.addEventListener('click', function (event) {
   <a href="/online-terapi/">Online Terapi</a>
   <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
   <a href="/hizmetler/">Hizmetler</a>
+  <a href="/sik-sorulan-sorular/">SSS</a>
   <a href="/blog/">Blog</a>
   <a href="/iletisim/">İletişim</a>
 </dialog>
@@ -253,8 +253,8 @@ document.addEventListener('click', function (event) {
     <h1 class="eyebrow eyebrow-lg">Hakkımda</h1>
     <div class="about-grid">
       <div class="about-text">
-        <div class="about-photo"><img loading="lazy" src="/assets/images/esnayi-ibrahimli-hakkimda.jpg" alt="Esnayi İbrahimli Şüküroğlu — Berlin'de online terapi hizmeti veren klinik psikolog"></div>
-        <h3>Klinik Psikolog, Psikoterapist</h3>
+        <div class="about-photo"><img width="800" height="1000" fetchpriority="high" src="/assets/images/esnayi-ibrahimli-hakkimda.jpg" alt="Esnayi İbrahimli Şüküroğlu — Berlin'de online terapi hizmeti veren klinik psikolog"></div>
+        <h2>Klinik Psikolog, Psikoterapist</h2>
         <p>Psikoloji lisans eğitimi sırasında klinik psikoloji alanındaki ilk deneyimlerinden birini İstanbul Fransız Lape Hastanesi'nde gerçekleştirdiği klinik psikoloji stajıyla edindi. Bu deneyimin ardından Üsküdar Üniversitesi'nde yetişkin odaklı Klinik Psikoloji yüksek lisans eğitimine başladı ve yüksek lisansını onur derecesiyle tamamladı. Yüksek lisans sürecinde 2018-2020 yılları arasında Üsküdar Üniversitesi Psikolojik Danışmanlık Birimi'nde süpervizyon kapsamında üniversite öğrencileriyle bireysel psikoterapi çalışmaları yürüttü; aynı dönemde NPİSTANBUL Beyin Hastanesi'nde klinik deneyim kazandı. Yüksek lisans tez çalışmasını alkol ve madde kullanım bozukluğu nedeniyle tedavi gören yetişkinlerle gerçekleştirdi.</p>
         <p>Mesleki gelişiminin önemli bir bölümünü Kognitif Terapi ve Şema Terapi alanlarında sürdürdü. Beck Institute öğretim üyesi ve Türkiye temsilcisi Dr. Emel Stroup ile çalıştı; asistanlığı süresince CBTiSTANBUL bünyesinde psikolog ve klinisyenlere yönelik eğitim ve workshopların organizasyonunda, mesleki içeriklerin hazırlanmasında ve çeşitli klinik eğitim çalışmalarında aktif rol aldı. Bu süreçte depresyon, anksiyete bozuklukları, obsesif kompulsif bozukluk, maruz bırakma ve tepki önleme (ERP), travma sonrası stres bozukluğu ve klinik değerlendirme alanlarında Beck yönelimli Kognitif Terapi eğitimlerini tamamladı.</p>
         <p>Şema Terapi alanında Dr. Alp Karaosmanoğlu tarafından verilen, International Society of Schema Therapy (ISST) onaylı Şema Terapi eğitim programını tamamladı. Mesleki gelişim sürecinde Dr. Judith Beck, Prof. Dr. David Veale, Dr. Gregoris Simos ve Dr. Christine Padesky gibi uluslararası alanda tanınan klinisyen ve araştırmacıların eğitimlerine ve kongre oturumlarına da katıldı. Prof. Dr. Doğan Şahin tarafından verilen Dinamik Psikoterapi Temel Eğitimini tamamlamıştır.</p>
@@ -266,41 +266,41 @@ document.addEventListener('click', function (event) {
 
     <!-- Workshops & Presentations -->
     <div class="cv-block">
-      <span class="eyebrow">Workshoplar & Sunumlar</span>
+      <h2 class="eyebrow">Workshoplar & Sunumlar</h2>
       <p class="cv-intro">Aşağıdaki eğitim ve workshoplarda konuşmacı olarak yer almış, sunumları kendisi gerçekleştirmiştir.</p>
       <div class="cv-list">
         <div class="cv-item">
           <span class="cv-date">26 Temmuz 2022</span>
           <div>
-            <h4>Öfke ve İntihar</h4>
+            <h3>Öfke ve İntihar</h3>
             <p>Psikoloji öğrencilerine yönelik online olarak gerçekleştirilen "Öfke ve İntihar" başlıklı workshopta konuşmacı olarak yer aldı.</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">1 Haziran 2022</span>
           <div>
-            <h4>CBT'de Terapistlerin Karşılaştığı Zorluklar</h4>
+            <h3>CBT'de Terapistlerin Karşılaştığı Zorluklar</h3>
             <p>Rasyonel Psikoloji Enstitüsü bünyesinde Doç. Dr. Murat Artıran ile birlikte gerçekleştirilen workshopta konuşmacı olarak yer aldı.</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">3 Temmuz 2021</span>
           <div>
-            <h4>Yas Süreci ve Klinisyenler İçin Yasla Çalışmak</h4>
+            <h3>Yas Süreci ve Klinisyenler İçin Yasla Çalışmak</h3>
             <p>CBTiSTANBUL bünyesinde ruh sağlığı profesyonellerine yönelik gerçekleştirilen webinarda, yas süreci ve yasla çalışan klinisyenlere yönelik psikoterapötik yaklaşımlar üzerine sunum gerçekleştirmiştir.</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">8 Ocak 2021</span>
           <div>
-            <h4>Nokturnal Panik Ataklar: Değerlendirme ve CBT Tedavisi</h4>
+            <h3>Nokturnal Panik Ataklar: Değerlendirme ve CBT Tedavisi</h3>
             <p>Beck Institute öğretim üyesi ve Türkiye temsilcisi Dr. Emel Stroup (ABPP, BICBT-CC, ACT) ile birlikte nokturnal panik atakların değerlendirilmesi ve Kognitif Terapi çerçevesinde ele alınmasına yönelik workshop sunumu gerçekleştirdi.</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">4 Aralık 2020</span>
           <div>
-            <h4>İntihar Davranışında CBT</h4>
+            <h3>İntihar Davranışında CBT</h3>
             <p>İntihar davranışının Kognitif Terapi perspektifinden değerlendirilmesi ve ele alınmasına yönelik, ruh sağlığı profesyonellerine yönelik eğitim sunumu gerçekleştirdi.</p>
           </div>
         </div>
@@ -309,41 +309,41 @@ document.addEventListener('click', function (event) {
 
     <!-- Conferences & Continuing Education -->
     <div class="cv-block">
-      <span class="eyebrow">Seçili Kongreler, Çalıştaylar & Mesleki Gelişim</span>
+      <h2 class="eyebrow">Seçili Kongreler, Çalıştaylar & Mesleki Gelişim</h2>
       <p class="cv-intro">Mesleki gelişimi kapsamında katılımcı olarak yer aldığı seçili eğitim, kongre ve çalıştaylar.</p>
       <div class="cv-list">
         <div class="cv-item">
           <span class="cv-date">Haziran 2026</span>
           <div>
-            <h4>"What Can I Expect from a (Lacanian) Psychoanalysis?"</h4>
+            <h3>"What Can I Expect from a (Lacanian) Psychoanalysis?"</h3>
             <p>Vicente Palomera · The NLS Initiative Berlin · IPU Berlin</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">4 Mayıs 2024</span>
           <div>
-            <h4>II. Schema Therapy Workshop Days</h4>
+            <h3>II. Schema Therapy Workshop Days</h3>
             <p>ISST Approved Continuing Education Program · 3 saat / 3 CE kredisi · Bahar Köse & Marsha Blank</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">29 Eylül–2 Ekim 2022</span>
           <div>
-            <h4>III. Uluslararası Katılımlı Kognitif Davranışçı Psikoterapiler Kongresi</h4>
+            <h3>III. Uluslararası Katılımlı Kognitif Davranışçı Psikoterapiler Kongresi</h3>
             <p>Ankara</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">1–3 Ekim 2020</span>
           <div>
-            <h4>II. Kognitif Davranışçı Terapiler Kongresi</h4>
+            <h3>II. Kognitif Davranışçı Terapiler Kongresi</h3>
             <p>İstanbul · Judith Beck, David Veale, Gregoris Simos, Emel Stroup ve Christine Padesky'nin seçili klinik oturumlarına katılım</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">10–11 Mayıs 2018</span>
           <div>
-            <h4>International Psychoanalysis Conference</h4>
+            <h3>International Psychoanalysis Conference</h3>
             <p>Transcultural Aspects of Psychoanalysis: Theory and Methods</p>
           </div>
         </div>
@@ -352,20 +352,20 @@ document.addEventListener('click', function (event) {
 
     <!-- Volunteer Work -->
     <div class="cv-block">
-      <span class="eyebrow">Gönüllü Çalışmalar</span>
+      <h2 class="eyebrow">Gönüllü Çalışmalar</h2>
       <p class="cv-intro">Mesleki çalışmalarının yanında afet ve kriz dönemlerinde psikososyal destek çalışmalarında da gönüllü olarak görev almıştır.</p>
       <div class="cv-list">
         <div class="cv-item">
           <span class="cv-date">2023</span>
           <div>
-            <h4>Hatay Depremi — Psikolojik İlk Yardım Çalışmaları</h4>
+            <h3>Hatay Depremi — Psikolojik İlk Yardım Çalışmaları</h3>
             <p>2023 Kahramanmaraş depremlerinin ardından Hatay'ın Defne ilçesinde depremden etkilenen bireylere yönelik gerçekleştirilen psikolojik ilk yardım projesinde klinik psikolog olarak gönüllü görev aldı. Çalışma, Mahir Yeşildal ve Prof. Dr. Arif Verimli ile birlikte yürütüldü.</p>
           </div>
         </div>
         <div class="cv-item">
           <span class="cv-date">2021</span>
           <div>
-            <h4>Marmaris Orman Yangınları — Klinik Psikolog, World Human Relief (WHR)</h4>
+            <h3>Marmaris Orman Yangınları — Klinik Psikolog, World Human Relief (WHR)</h3>
             <p>Prof. Dr. Ayten Zara'nın kurucusu olduğu World Human Relief (WHR) bünyesinde, 2021 Marmaris orman yangınlarının ardından yürütülen saha çalışmalarında klinik psikolog ve eş koordinatör olarak gönüllü görev aldı. Afetten etkilenen bireylere yönelik travma odaklı psikososyal destek çalışmalarında yer aldı; akut stres ve travma sonrası stres tepkilerine ilişkin psikoeğitim çalışmaları yürüttü ve saha koordinasyonuna katkı sağladı.</p>
           </div>
         </div>

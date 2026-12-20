@@ -144,8 +144,8 @@
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<link rel="stylesheet" href="/assets/site.css?v=pages1">
-<script defer src="/assets/site.js?v=pages1"></script>
+<link rel="stylesheet" href="/assets/site.css?v=studio2">
+<script defer src="/assets/site.js?v=studio2"></script>
 <noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
 </head>
 <body>
@@ -178,14 +178,13 @@
   <nav aria-label="Main menu">
     <a href="/en/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
     <div class="nav-links">
-      <a href="/en/">Home</a>
       <a href="/en/about/">About</a>
       <a href="/en/online-therapy/">Online Therapy</a>
       <a href="/en/areas/">Areas of Practice</a>
       <a href="/en/services/">Services</a>
-      <a href="/en/blog/">Blog</a>
+      <a href="/en/faq/">FAQ</a>
     </div>
-    <a aria-current="page" href="/en/contact/" class="nav-cta">Get in touch</a>
+    <a aria-current="page" href="/en/contact/" class="nav-cta">Request a session</a>
     <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
   </nav>
 </header>
@@ -197,6 +196,7 @@
   <a href="/en/online-therapy/">Online Therapy</a>
   <a href="/en/areas/">Areas of Practice</a>
   <a href="/en/services/">Services</a>
+  <a href="/en/faq/">FAQ</a>
   <a href="/en/blog/">Blog</a>
   <a aria-current="page" href="/en/contact/">Contact</a>
 </dialog>
@@ -227,7 +227,7 @@
     </div>
 
     <div class="contact-form-wrap">
-      <h3>Application Form</h3>
+      <h2>Application Form</h2>
       <p class="form-note" style="margin-top:-10px; margin-bottom:24px;">You will receive a response to your request as soon as possible.</p>
       <p class="form-note">Name and email are required. Please leave sensitive health information out of your message. <a href="/kvkk/">Privacy notice (Turkish)</a></p>
       <form method="post" action="/api/contact" id="contactForm" class="contact-form" novalidate>
@@ -344,6 +344,7 @@
 
     contactForm.addEventListener('input', ({target}) => {
       if (!target.hasAttribute('aria-invalid')) return;
+      target.parentElement.querySelector('.field-error')?.remove();
       target.removeAttribute('aria-invalid');
       target.removeAttribute('aria-describedby');
       cfStatus.hidden = true;
@@ -366,14 +367,20 @@
       const invalid = name.length < 2 ? 'name' :
         (!email || !contactForm.elements.email.validity.valid || !/^[^@\s]+@[^@\s]+[.][^@\s]+$/.test(email)) ? 'email' : null;
       contactForm.querySelectorAll('[aria-invalid]').forEach(field => {
+        field.parentElement.querySelector('.field-error')?.remove();
         field.removeAttribute('aria-invalid');
         field.removeAttribute('aria-describedby');
       });
       if(invalid){
         const field = contactForm.elements[invalid];
         field.setAttribute('aria-invalid','true');
-        field.setAttribute('aria-describedby','cf-status');
-        cfShowStatus('error', CF_ERROR_MESSAGES['invalid_' + invalid]);
+        const error = document.createElement('p');
+        error.id = field.id + '-error';
+        error.className = 'field-error';
+        error.setAttribute('role', 'alert');
+        field.after(error);
+        field.setAttribute('aria-describedby', error.id);
+        error.textContent = CF_ERROR_MESSAGES['invalid_' + invalid];
         field.focus();
         return;
       }

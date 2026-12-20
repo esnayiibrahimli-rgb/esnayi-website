@@ -23,6 +23,11 @@
     toggle.setAttribute('aria-expanded', 'true');
   };
   document.querySelector('#closePanel').onclick = () => panel.close();
+  panel.addEventListener('click', event => {
+    if (event.target !== panel) return;
+    const bounds = panel.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right) panel.close();
+  });
   panel.onclose = () => toggle.setAttribute('aria-expanded', 'false');
   matchMedia('(min-width: 1101px)').onchange = e => {
     if (e.matches && panel.open) panel.close();

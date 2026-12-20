@@ -1,3 +1,6 @@
 src
 wrangler.jsonc
 .assetsignore
+
+indexhtml.html
+en/en-index.html

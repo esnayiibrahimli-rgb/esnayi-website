@@ -125,7 +125,7 @@ html:has(dialog[open]) { overflow:hidden }
 .intro .lead-italic { font-size:14px }
 
 /* Biography, timeline and legal pages */
-.about-center > h2 { margin-bottom:40px }
+.about-center > h1 { margin-bottom:40px }
 .about-text,.cv-block { position:relative; padding-left:37% }
 .about-photo { position:absolute; inset:0 auto auto 0; width:30% }
 .about-photo img { width:100%; aspect-ratio:.8; object-fit:cover; border-radius:180px 180px 16px 16px }
@@ -182,7 +182,7 @@ html:has(dialog[open]) { overflow:hidden }
 /* Contact */
 .wrap:has(> .contact-grid) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); align-items:start; gap:6% }
 .contact-grid { grid-template-columns:1fr; gap:28px }
-.contact-grid h2 { font-size:clamp(34px,3.8vw,52px)!important }
+.contact-grid h1 { font-size:clamp(34px,3.8vw,52px)!important }
 .contact-row { display:flex; flex-wrap:wrap; gap:6px 12px; padding:16px 0; border-top:1px solid #c8d3c7; justify-content:space-between; align-items:center }
 .contact-note { background:#dfe9dd; border:0; font-size:15px; padding:26px }
 .contact-note strong { display:block; margin-bottom:6px }
@@ -307,3 +307,14 @@ footer { background:var(--ink); color:#f9f8ef; font-size:15px }
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after { transition:none !important; animation:none !important }
 }
+
+/* Independently addressable service and question pages */
+.service-card h3 a:hover { text-decoration:underline; text-underline-offset:5px }
+.answer-page .wrap { max-width:1000px }
+.answer-page h1 { margin-bottom:30px }
+.answer-page p { margin:12px 0 24px; font-size:17px }
+.answer-page img { width:100%; aspect-ratio:2.4; object-fit:cover; border-radius:20px; margin:24px 0 }
+.answer-page details { padding:18px 0; border-top:1px solid var(--line) }
+.answer-page summary { cursor:pointer; font-weight:600; font-size:18px }
+.answer-page h2 { font-size:clamp(25px,3vw,34px); margin-top:32px }
+.answer-page .btn-primary { margin-top:14px }

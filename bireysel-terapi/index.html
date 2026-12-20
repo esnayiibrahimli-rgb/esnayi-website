@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18609115741"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18609115741');
+</script>
+  <!-- Event snippet for İletişim tıklaması conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18609115741/z0NYCLHS-8MdEN2kwqlF',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+  <script>
+document.addEventListener('click', function (event) {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+
+  const href = link.getAttribute('href');
+  const isContactLink =
+    href.startsWith('mailto:') ||
+    /^https:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//i.test(href);
+
+  if (isContactLink) {
+    gtag_report_conversion();
+  }
+});
+
+/* Not: iletişim formunun dönüşüm sinyali artık burada değil — sadece
+   sunucu (Cloudflare Worker) başvuruyu başarıyla aldığını doğruladığında,
+   sayfa altındaki form gönderim kodu içinden tetikleniyor. */
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yetişkinler için bireysel terapi | Esnayi İbrahimli Şüküroğlu</title>
+<meta name="google-site-verification" content="tDn50vp-9pNvOGZj0sVvLC7WP42arfuaOo_-UybI8p4" />
+<meta name="description" content="Berlin merkezli klinik psikolog Esnayi İbrahimli Şüküroğlu ile Türkçe online bireysel terapi ve ilk görüşme hakkında bilgi alın.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://esnayiibrahimli.com/bireysel-terapi/">
+
+<link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/bireysel-terapi/">
+<link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/individual-therapy/">
+<link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/bireysel-terapi/">
+<meta property="og:image:alt" content="Esnayi İbrahimli Şüküroğlu">
+<meta name="twitter:image:alt" content="Esnayi İbrahimli Şüküroğlu">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://esnayiibrahimli.com/#website",
+      "@type": "WebSite",
+      "url": "https://esnayiibrahimli.com/",
+      "name": "Esnayi İbrahimli Şüküroğlu",
+      "inLanguage": [
+        "tr",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://esnayiibrahimli.com/#person"
+      }
+    },
+    {
+      "@id": "https://esnayiibrahimli.com/bireysel-terapi/#page",
+      "@type": "WebPage",
+      "url": "https://esnayiibrahimli.com/bireysel-terapi/",
+      "name": "Yetişkinler için bireysel terapi | Esnayi İbrahimli Şüküroğlu",
+      "description": "Berlin merkezli klinik psikolog Esnayi İbrahimli Şüküroğlu ile Türkçe online bireysel terapi ve ilk görüşme hakkında bilgi alın.",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://esnayiibrahimli.com/#website"
+      },
+      "about": {
+        "@id": "https://esnayiibrahimli.com/#person"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://esnayiibrahimli.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Yetişkinler için bireysel terapi",
+            "item": "https://esnayiibrahimli.com/bireysel-terapi/"
+          }
+        ]
+      },
+      "mainEntity": {
+        "@id": "https://esnayiibrahimli.com/bireysel-terapi/#service"
+      }
+    },
+    {
+      "@id": "https://esnayiibrahimli.com/#person",
+      "@type": "Person",
+      "name": "Esnayi İbrahimli Şüküroğlu",
+      "url": "https://esnayiibrahimli.com/",
+      "image": "https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg",
+      "jobTitle": "Klinik Psikolog ve Psikoterapist",
+      "workLocation": {
+        "@type": "City",
+        "name": "Berlin"
+      },
+      "sameAs": [
+        "https://www.instagram.com/esnayi_ibrahimli/",
+        "https://www.linkedin.com/in/esnayiibrahimli"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Türkçe online bireysel terapi",
+            "provider": {
+              "@id": "https://esnayiibrahimli.com/#person"
+            },
+            "url": "https://esnayiibrahimli.com/bireysel-terapi/",
+            "@id": "https://esnayiibrahimli.com/bireysel-terapi/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Süpervizyon desteği",
+            "provider": {
+              "@id": "https://esnayiibrahimli.com/#person"
+            },
+            "url": "https://esnayiibrahimli.com/supervizyon/",
+            "@id": "https://esnayiibrahimli.com/supervizyon/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Kurumsal danışmanlık",
+            "provider": {
+              "@id": "https://esnayiibrahimli.com/#person"
+            },
+            "url": "https://esnayiibrahimli.com/kurumsal-danismanlik/",
+            "@id": "https://esnayiibrahimli.com/kurumsal-danismanlik/#service"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://esnayiibrahimli.com/bireysel-terapi/#service",
+      "@type": "Service",
+      "name": "Bireysel Terapi",
+      "description": "Kendi temponuzda, düzenli seanslarla ilerleyen bire bir online terapi süreci.",
+      "provider": {
+        "@id": "https://esnayiibrahimli.com/#person"
+      },
+      "url": "https://esnayiibrahimli.com/bireysel-terapi/",
+      "image": "https://esnayiibrahimli.com/assets/images/bireysel-terapi.jpg"
+    }
+  ]
+}</script>
+<noscript><style>.page-section { display: block !important; }</style></noscript>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Esnayi İbrahimli Şüküroğlu">
+<meta property="og:title" content="Yetişkinler için bireysel terapi | Esnayi İbrahimli Şüküroğlu">
+<meta property="og:description" content="Berlin merkezli klinik psikolog Esnayi İbrahimli Şüküroğlu ile Türkçe online bireysel terapi ve ilk görüşme hakkında bilgi alın.">
+<meta property="og:url" content="https://esnayiibrahimli.com/bireysel-terapi/">
+<meta property="og:image" content="https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg">
+<meta property="og:locale" content="tr_TR">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yetişkinler için bireysel terapi | Esnayi İbrahimli Şüküroğlu">
+<meta name="twitter:description" content="Berlin merkezli klinik psikolog Esnayi İbrahimli Şüküroğlu ile Türkçe online bireysel terapi ve ilk görüşme hakkında bilgi alın.">
+<meta name="twitter:image" content="https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg">
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/images/favicon-180.png">
+
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=pages1">
+<script defer src="/assets/site.js?v=pages1"></script>
+<noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#content">İçeriğe geç</a>
+
+<header>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-contacts">
+        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-3.7-6.75"/><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l0.9-4.3A8 8 0 0 1 20 12Z"/><path d="M9 9.6c0 3.4 2.7 6 6 6" stroke-linecap="round"/></svg>
+          +90 505 025 14 72
+        </a>
+        <a href="mailto:info@esnayiibrahimli.com" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          info@esnayiibrahimli.com
+        </a>
+      </div>
+      <div class="topbar-social">
+        <a href="/en/individual-therapy/" class="topbar-item language" lang="en" hreflang="en" aria-label="English" style="font-weight:600; letter-spacing:0.04em;">EN</a>
+        <a href="https://www.instagram.com/esnayi_ibrahimli?igsh=YzRoMzBibzc0MjVy&igsi=YzRoMzBibzc0MjVy&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/esnayiibrahimli" target="_blank" rel="noopener" aria-label="LinkedIn" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8.5" r="0.9" fill="currentColor" stroke="none"/><path d="M8 11.5v6" stroke-linecap="round"/><path d="M12.5 17.5v-3.5c0-1.4 1-2.3 2.2-2.3 1.2 0 1.8 0.8 1.8 2.3v3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 11.5v6" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <nav aria-label="Ana menü">
+    <a href="/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
+    <div class="nav-links">
+      <a href="/">Ana Sayfa</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/online-terapi/">Online Terapi</a>
+      <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/blog/">Blog</a>
+    </div>
+    <a href="/iletisim/" class="nav-cta">Randevu Talebi</a>
+    <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<dialog aria-label="Ana menü" class="mobile-panel" id="mobilePanel">
+  <button class="close-btn" id="closePanel" aria-label="Menüyü kapat">×</button>
+  <a href="/">Ana Sayfa</a>
+  <a href="/hakkimda/">Hakkımda</a>
+  <a href="/online-terapi/">Online Terapi</a>
+  <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+  <a href="/hizmetler/">Hizmetler</a>
+  <a href="/blog/">Blog</a>
+  <a href="/iletisim/">İletişim</a>
+</dialog>
+<main id="content" tabindex="-1">
+<section class="page-section active answer-page" id="bireysel-terapi"><div class="wrap"><h1>Yetişkinler için bireysel terapi</h1><p>Kendi temponuzda, düzenli seanslarla ilerleyen bire bir online terapi süreci.</p><img src="/assets/images/bireysel-terapi.jpg" alt="Bireysel Terapi"><p>Berlin merkezli bir klinik psikolog olarak yetişkinlere Türkçe online terapi sunuyorum.</p><h2>İlk görüşmede ne konuşulur ve seans sıklığı nasıl belirlenir?</h2><p>İlk görüşmede ihtiyacınızı birlikte değerlendirir, ardından size uygun sıklıkta düzenli seanslar planlarız.</p><a class="btn-ghost" href="/calisma-alanlarim/">Çalışma alanlarım →</a><div><a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="btn-primary">Randevu talep et</a></div><div class="shortcuts"><a class="btn-ghost" href="/hizmetler/">Terapi, süpervizyon ve kurumsal danışmanlık →</a><a class="btn-ghost" href="/iletisim/">İletişim ve randevu talebi →</a></div></div></section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <div class="fname">Esnayi İbrahimli Şüküroğlu</div>
+      <div class="froll">Klinik Psikolog · Psikoterapist</div>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/esnayi_ibrahimli?igsh=YzRoMzBibzc0MjVy&igsi=YzRoMzBibzc0MjVy&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12a8 8 0 1 1-3.7-6.75"/><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l0.9-4.3A8 8 0 0 1 20 12Z"/><path d="M9 9.6c0 3.4 2.7 6 6 6" stroke-linecap="round"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/esnayiibrahimli" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8.5" r="0.9" fill="currentColor" stroke="none"/><path d="M8 11.5v6" stroke-linecap="round"/><path d="M12.5 17.5v-3.5c0-1.4 1-2.3 2.2-2.3 1.2 0 1.8 0.8 1.8 2.3v3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 11.5v6" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-heading">Sayfalar</div>
+      <a href="/">Ana Sayfa</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/online-terapi/">Online Terapi</a>
+      <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/sik-sorulan-sorular/">Sık sorulan sorular</a>
+      <a href="/blog/">Blog</a>
+      <a href="/iletisim/">İletişim</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-heading">İletişim</div>
+      <a href="https://wa.me/905050251472" target="_blank" rel="noopener">+90 505 025 14 72</a>
+      <a href="mailto:info@esnayiibrahimli.com">info@esnayiibrahimli.com</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div class="fcopy">&copy; <span id="year"></span> Esnayi İbrahimli Şüküroğlu. Tüm hakları saklıdır.</div>
+    <div style="display:flex; gap:20px;">
+      <a href="/impressum/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Impressum</a>
+      <a href="/kvkk/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">KVKK Aydınlatma Metni</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="WhatsApp'tan yazın">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 12a8 8 0 1 1-3.7-6.75"/><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l0.9-4.3A8 8 0 0 1 20 12Z"/><path d="M9 9.6c0 3.4 2.7 6 6 6" stroke-linecap="round"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+</body>
+</html>

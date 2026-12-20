@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://esnayiibrahimli.com/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/" />
@@ -11,5 +11,119 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/hakkimda/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/hakkimda/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/hakkimda/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/hakkimda/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/hakkimda/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/online-terapi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/online-terapi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/online-therapy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/online-terapi/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/online-therapy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/online-terapi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/online-therapy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/online-terapi/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/calisma-alanlarim/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/calisma-alanlarim/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/areas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/calisma-alanlarim/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/areas/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/calisma-alanlarim/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/areas/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/calisma-alanlarim/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/hizmetler/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/hizmetler/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/hizmetler/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/hizmetler/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/hizmetler/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/iletisim/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/iletisim/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/iletisim/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/iletisim/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/iletisim/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/kvkk/</loc>
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/impressum/</loc>
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/sik-sorulan-sorular/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/sik-sorulan-sorular/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/sik-sorulan-sorular/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/sik-sorulan-sorular/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/sik-sorulan-sorular/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/supervizyon/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/supervizyon/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/supervision/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/supervizyon/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/supervision/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/supervizyon/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/supervision/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/supervizyon/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/bireysel-terapi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/bireysel-terapi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/individual-therapy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/bireysel-terapi/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/individual-therapy/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/bireysel-terapi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/individual-therapy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/bireysel-terapi/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/kurumsal-danismanlik/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/kurumsal-danismanlik/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/corporate-consulting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/kurumsal-danismanlik/" />
+  </url>
+  <url>
+    <loc>https://esnayiibrahimli.com/en/corporate-consulting/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://esnayiibrahimli.com/kurumsal-danismanlik/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://esnayiibrahimli.com/en/corporate-consulting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/kurumsal-danismanlik/" />
   </url>
 </urlset>

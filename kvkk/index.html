@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18609115741"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18609115741');
+</script>
+  <!-- Event snippet for İletişim tıklaması conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18609115741/z0NYCLHS-8MdEN2kwqlF',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+  <script>
+document.addEventListener('click', function (event) {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+
+  const href = link.getAttribute('href');
+  const isContactLink =
+    href.startsWith('mailto:') ||
+    /^https:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//i.test(href);
+
+  if (isContactLink) {
+    gtag_report_conversion();
+  }
+});
+
+/* Not: iletişim formunun dönüşüm sinyali artık burada değil — sadece
+   sunucu (Cloudflare Worker) başvuruyu başarıyla aldığını doğruladığında,
+   sayfa altındaki form gönderim kodu içinden tetikleniyor. */
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KVKK Aydınlatma Metni | Esnayi İbrahimli Şüküroğlu</title>
+<meta name="google-site-verification" content="tDn50vp-9pNvOGZj0sVvLC7WP42arfuaOo_-UybI8p4" />
+<meta name="description" content="Kişisel verilerin işlenmesi, saklanması ve haklarınız hakkında bilgiler.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://esnayiibrahimli.com/kvkk/">
+
+
+<meta property="og:image:alt" content="Esnayi İbrahimli Şüküroğlu">
+<meta name="twitter:image:alt" content="Esnayi İbrahimli Şüküroğlu">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://esnayiibrahimli.com/#website",
+      "@type": "WebSite",
+      "url": "https://esnayiibrahimli.com/",
+      "name": "Esnayi İbrahimli Şüküroğlu",
+      "inLanguage": [
+        "tr",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://esnayiibrahimli.com/#person"
+      }
+    },
+    {
+      "@id": "https://esnayiibrahimli.com/kvkk/#page",
+      "@type": "WebPage",
+      "url": "https://esnayiibrahimli.com/kvkk/",
+      "name": "KVKK Aydınlatma Metni | Esnayi İbrahimli Şüküroğlu",
+      "description": "Kişisel verilerin işlenmesi, saklanması ve haklarınız hakkında bilgiler.",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://esnayiibrahimli.com/#website"
+      },
+      "about": {
+        "@id": "https://esnayiibrahimli.com/#person"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://esnayiibrahimli.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "KVKK Aydınlatma Metni",
+            "item": "https://esnayiibrahimli.com/kvkk/"
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://esnayiibrahimli.com/#person",
+      "@type": "Person",
+      "name": "Esnayi İbrahimli Şüküroğlu",
+      "url": "https://esnayiibrahimli.com/",
+      "image": "https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg",
+      "jobTitle": "Klinik Psikolog ve Psikoterapist",
+      "workLocation": {
+        "@type": "City",
+        "name": "Berlin"
+      },
+      "sameAs": [
+        "https://www.instagram.com/esnayi_ibrahimli/",
+        "https://www.linkedin.com/in/esnayiibrahimli"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Türkçe online bireysel terapi",
+            "provider": {
+              "@id": "https://esnayiibrahimli.com/#person"
+            },
+            "url": "https://esnayiibrahimli.com/bireysel-terapi/",
+            "@id": "https://esnayiibrahimli.com/bireysel-terapi/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Süpervizyon desteği",
+            "provider": {
+              "@id": "https://esnayiibrahimli.com/#person"
+            },
+            "url": "https://esnayiibrahimli.com/supervizyon/",
+            "@id": "https://esnayiibrahimli.com/supervizyon/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Kurumsal danışmanlık",
+            "provider": {
+              "@id": "https://esnayiibrahimli.com/#person"
+            },
+            "url": "https://esnayiibrahimli.com/kurumsal-danismanlik/",
+            "@id": "https://esnayiibrahimli.com/kurumsal-danismanlik/#service"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<noscript><style>.page-section { display: block !important; }</style></noscript>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Esnayi İbrahimli Şüküroğlu">
+<meta property="og:title" content="KVKK Aydınlatma Metni | Esnayi İbrahimli Şüküroğlu">
+<meta property="og:description" content="Kişisel verilerin işlenmesi, saklanması ve haklarınız hakkında bilgiler.">
+<meta property="og:url" content="https://esnayiibrahimli.com/kvkk/">
+<meta property="og:image" content="https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg">
+<meta property="og:locale" content="tr_TR">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KVKK Aydınlatma Metni | Esnayi İbrahimli Şüküroğlu">
+<meta name="twitter:description" content="Kişisel verilerin işlenmesi, saklanması ve haklarınız hakkında bilgiler.">
+<meta name="twitter:image" content="https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg">
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/images/favicon-180.png">
+
+<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=pages1">
+<script defer src="/assets/site.js?v=pages1"></script>
+<noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#content">İçeriğe geç</a>
+
+<header>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-contacts">
+        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-3.7-6.75"/><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l0.9-4.3A8 8 0 0 1 20 12Z"/><path d="M9 9.6c0 3.4 2.7 6 6 6" stroke-linecap="round"/></svg>
+          +90 505 025 14 72
+        </a>
+        <a href="mailto:info@esnayiibrahimli.com" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          info@esnayiibrahimli.com
+        </a>
+      </div>
+      <div class="topbar-social">
+        <a href="/en/" class="topbar-item language" lang="en" hreflang="en" aria-label="English" style="font-weight:600; letter-spacing:0.04em;">EN</a>
+        <a href="https://www.instagram.com/esnayi_ibrahimli?igsh=YzRoMzBibzc0MjVy&igsi=YzRoMzBibzc0MjVy&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/esnayiibrahimli" target="_blank" rel="noopener" aria-label="LinkedIn" class="topbar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8.5" r="0.9" fill="currentColor" stroke="none"/><path d="M8 11.5v6" stroke-linecap="round"/><path d="M12.5 17.5v-3.5c0-1.4 1-2.3 2.2-2.3 1.2 0 1.8 0.8 1.8 2.3v3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 11.5v6" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <nav aria-label="Ana menü">
+    <a href="/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
+    <div class="nav-links">
+      <a href="/">Ana Sayfa</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/online-terapi/">Online Terapi</a>
+      <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/blog/">Blog</a>
+    </div>
+    <a href="/iletisim/" class="nav-cta">Randevu Talebi</a>
+    <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<dialog aria-label="Ana menü" class="mobile-panel" id="mobilePanel">
+  <button class="close-btn" id="closePanel" aria-label="Menüyü kapat">×</button>
+  <a href="/">Ana Sayfa</a>
+  <a href="/hakkimda/">Hakkımda</a>
+  <a href="/online-terapi/">Online Terapi</a>
+  <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+  <a href="/hizmetler/">Hizmetler</a>
+  <a href="/blog/">Blog</a>
+  <a href="/iletisim/">İletişim</a>
+</dialog>
+<main id="content" tabindex="-1">
+<section class="page-section active" id="kvkk">
+  <div class="wrap" style="max-width:760px;">
+    <h1 class="eyebrow">KVKK Aydınlatma Metni</h1>
+    <div class="legal-text" style="margin-top:8px;">
+      <h3 style="text-align:left; margin-top:32px;">Veri Sorumlusu</h3>
+      <p>Bu internet sitesi üzerinden paylaşılan kişisel verileriniz, veri sorumlusu sıfatıyla Esnayi İbrahimli Şüküroğlu tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında işlenmektedir.</p>
+      <p>İletişim: <a href="mailto:info@esnayiibrahimli.com" style="color:var(--accent-deep); text-decoration:underline;">info@esnayiibrahimli.com</a></p>
+
+      <h3 style="text-align:left; margin-top:32px;">İşlenen Kişisel Veriler</h3>
+      <p>Web sitesi üzerinden benimle iletişime geçmeniz halinde ad-soyad, e-posta adresi, telefon numarası ve tarafınızca iletilen mesaj içeriği gibi kişisel verileriniz işlenebilir.</p>
+      <p>İletişim formu, ayrı bir e-posta uygulaması açmadan doğrudan site üzerinden gönderilir. Form bilgileriniz, sitenin barındırıldığı Cloudflare altyapısı üzerinden işlenip e-posta gönderim hizmeti sağlayan Brevo aracılığıyla tarafıma e-posta olarak iletilir; bilgileriniz ayrı bir veri tabanında saklanmaz. Spam ve kötüye kullanımı önlemek amacıyla form gönderimleri Cloudflare Turnstile ile doğrulanır; bu doğrulama sırasında IP adresiniz gibi teknik veriler Cloudflare tarafından işlenebilir.</p>
+
+      <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin İşlenme Amaçları</h3>
+      <p>Kişisel verileriniz;</p>
+      <ul style="color:var(--text-muted); margin:-8px 0 16px; padding-left:20px; line-height:1.8;">
+        <li>iletişim talebinizin yanıtlanması,</li>
+        <li>görüşme veya bilgi talebinizin değerlendirilmesi,</li>
+        <li>tarafınızla gerekli iletişimin yürütülmesi</li>
+      </ul>
+      <p>amaçlarıyla sınırlı olarak işlenmektedir.</p>
+
+      <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin Toplanma Yöntemi ve Hukuki Sebebi</h3>
+      <p>Kişisel verileriniz; iletişim formu, e-posta, telefon veya WhatsApp aracılığıyla elektronik ortamda ve doğrudan tarafınızca iletilmektedir.</p>
+      <p>Verileriniz, KVKK'nın 5. maddesinde belirtilen kişisel veri işleme şartları kapsamında, iletişim talebinizin yanıtlanması ve gerekli iletişimin yürütülmesi amacıyla işlenmektedir.</p>
+
+      <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin Aktarılması</h3>
+      <p>Kişisel verileriniz, yasal bir zorunluluk bulunmadıkça üçüncü kişilerle paylaşılmaz.</p>
+      <p>İletişim formu üzerinden ilettiğiniz bilgiler; e-posta gönderimini sağlamak amacıyla Brevo (Sendinblue S.A.) hizmetine, spam koruması amacıyla ise yalnızca doğrulama jetonu ve IP adresi gibi teknik veriler Cloudflare, Inc. hizmetine aktarılır. Bu hizmet sağlayıcılar, yalnızca belirtilen teknik amaçlarla ve tarafımca verilen talimatlar doğrultusunda veri işleyen (veri işleyen sıfatıyla hareket eden) hizmet sağlayıcılardır.</p>
+      <p>WhatsApp, e-posta veya diğer üçüncü taraf iletişim hizmetlerinin kullanılması halinde, ilgili hizmet sağlayıcılarının kendi gizlilik ve veri işleme politikaları geçerli olabilir.</p>
+
+      <h3 style="text-align:left; margin-top:32px;">Saklama Süresi</h3>
+      <p>Kişisel verileriniz, işlenme amaçlarının gerektirdiği süre boyunca ve ilgili mevzuat kapsamında gerekli olduğu ölçüde saklanır. İşlenmesini gerektiren sebeplerin ortadan kalkması halinde silinir, yok edilir veya anonim hale getirilir.</p>
+
+      <h3 style="text-align:left; margin-top:32px;">Haklarınız</h3>
+      <p>KVKK'nın 11. maddesi kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, kişisel verileriniz hakkında bilgi talep etme, düzeltilmesini veya silinmesini isteme ve Kanun kapsamında sahip olduğunuz diğer hakları kullanabilirsiniz.</p>
+      <p>Bu kapsamdaki taleplerinizi <a href="mailto:info@esnayiibrahimli.com" style="color:var(--accent-deep); text-decoration:underline;">info@esnayiibrahimli.com</a> adresine iletebilirsiniz.</p>
+
+      <h3 style="text-align:left; margin-top:32px;">Üçüncü Taraf Bağlantıları</h3>
+      <p>Web sitesinde WhatsApp, Instagram ve LinkedIn gibi üçüncü taraf platformlara yönlendiren bağlantılar bulunabilir. Bu bağlantılar üzerinden ilgili platformlara geçiş yapılması halinde, söz konusu platformların kendi gizlilik politikaları geçerlidir.</p>
+
+      <p style="margin-top:32px; font-size:13px; color:var(--text-faint);">Son güncelleme: Aralık 2026</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <div class="fname">Esnayi İbrahimli Şüküroğlu</div>
+      <div class="froll">Klinik Psikolog · Psikoterapist</div>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/esnayi_ibrahimli?igsh=YzRoMzBibzc0MjVy&igsi=YzRoMzBibzc0MjVy&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12a8 8 0 1 1-3.7-6.75"/><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l0.9-4.3A8 8 0 0 1 20 12Z"/><path d="M9 9.6c0 3.4 2.7 6 6 6" stroke-linecap="round"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/esnayiibrahimli" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8.5" r="0.9" fill="currentColor" stroke="none"/><path d="M8 11.5v6" stroke-linecap="round"/><path d="M12.5 17.5v-3.5c0-1.4 1-2.3 2.2-2.3 1.2 0 1.8 0.8 1.8 2.3v3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 11.5v6" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-heading">Sayfalar</div>
+      <a href="/">Ana Sayfa</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/online-terapi/">Online Terapi</a>
+      <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/sik-sorulan-sorular/">Sık sorulan sorular</a>
+      <a href="/blog/">Blog</a>
+      <a href="/iletisim/">İletişim</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-heading">İletişim</div>
+      <a href="https://wa.me/905050251472" target="_blank" rel="noopener">+90 505 025 14 72</a>
+      <a href="mailto:info@esnayiibrahimli.com">info@esnayiibrahimli.com</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div class="fcopy">&copy; <span id="year"></span> Esnayi İbrahimli Şüküroğlu. Tüm hakları saklıdır.</div>
+    <div style="display:flex; gap:20px;">
+      <a href="/impressum/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Impressum</a>
+      <a aria-current="page" href="/kvkk/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">KVKK Aydınlatma Metni</a>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="WhatsApp'tan yazın">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 12a8 8 0 1 1-3.7-6.75"/><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l0.9-4.3A8 8 0 0 1 20 12Z"/><path d="M9 9.6c0 3.4 2.7 6 6 6" stroke-linecap="round"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+</body>
+</html>

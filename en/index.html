@@ -14,8 +14,7 @@
 <link rel="alternate" hreflang="x-default" href="https://esnayiibrahimli.com/">
 <meta property="og:image:alt" content="Esnayi İbrahimli Şüküroğlu">
 <meta name="twitter:image:alt" content="Esnayi İbrahimli Şüküroğlu">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -32,14 +31,17 @@
       }
     },
     {
+      "@id": "https://esnayiibrahimli.com/en/#page",
       "@type": "ProfilePage",
-      "@id": "https://esnayiibrahimli.com/en/#profile",
       "url": "https://esnayiibrahimli.com/en/",
       "name": "Online Therapy in Turkish | Berlin | Esnayi İbrahimli Şüküroğlu",
       "description": "Berlin-based clinical psychologist Esnayi İbrahimli Şüküroğlu offers online therapy in Turkish for adults, supervision and corporate consulting.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://esnayiibrahimli.com/#website"
+      },
+      "about": {
+        "@id": "https://esnayiibrahimli.com/#person"
       },
       "mainEntity": {
         "@id": "https://esnayiibrahimli.com/#person"
@@ -68,7 +70,9 @@
             "name": "Online individual therapy in Turkish",
             "provider": {
               "@id": "https://esnayiibrahimli.com/#person"
-            }
+            },
+            "url": "https://esnayiibrahimli.com/en/individual-therapy/",
+            "@id": "https://esnayiibrahimli.com/en/individual-therapy/#service"
           }
         },
         {
@@ -78,7 +82,9 @@
             "name": "Supervision support",
             "provider": {
               "@id": "https://esnayiibrahimli.com/#person"
-            }
+            },
+            "url": "https://esnayiibrahimli.com/en/supervision/",
+            "@id": "https://esnayiibrahimli.com/en/supervision/#service"
           }
         },
         {
@@ -88,14 +94,15 @@
             "name": "Corporate consulting",
             "provider": {
               "@id": "https://esnayiibrahimli.com/#person"
-            }
+            },
+            "url": "https://esnayiibrahimli.com/en/corporate-consulting/",
+            "@id": "https://esnayiibrahimli.com/en/corporate-consulting/#service"
           }
         }
       ]
     }
   ]
-}
-</script>
+}</script>
 <noscript><style>.page-section { display: block !important; }</style></noscript>
 
 <!-- Open Graph -->
@@ -115,17 +122,18 @@
 <meta name="twitter:image" content="https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg">
 
 <!-- Favicon -->
-<link rel="icon" href="../favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon-16.png">
-<link rel="apple-touch-icon" href="../assets/images/favicon-180.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/images/favicon-180.png">
 
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<link rel="stylesheet" href="/assets/site.css?v=20261220">
-<script defer src="/assets/site.js?v=20261220"></script>
+
+<link rel="stylesheet" href="/assets/site.css?v=pages1">
+<script defer src="/assets/site.js?v=pages1"></script>
 <noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
+<script type="application/json" id="legacy-routes">{"home": "/en/", "about": "/en/about/", "online-therapy": "/en/online-therapy/", "areas": "/en/areas/", "services": "/en/services/", "contact": "/en/contact/", "blog": "/en/blog/"}</script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -155,33 +163,31 @@
     </div>
   </div>
   <nav aria-label="Main menu">
-    <a href="#home" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
+    <a aria-current="page" href="/en/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
     <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#online-therapy">Online Therapy</a>
-      <a href="#areas">Areas of Practice</a>
-      <a href="#services">Services</a>
-      <a href="#blog">Blog</a>
+      <a aria-current="page" href="/en/">Home</a>
+      <a href="/en/about/">About</a>
+      <a href="/en/online-therapy/">Online Therapy</a>
+      <a href="/en/areas/">Areas of Practice</a>
+      <a href="/en/services/">Services</a>
+      <a href="/en/blog/">Blog</a>
     </div>
-    <a href="#contact" class="nav-cta">Get in touch</a>
+    <a href="/en/contact/" class="nav-cta">Get in touch</a>
     <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
   </nav>
 </header>
 
 <dialog aria-label="Main menu" class="mobile-panel" id="mobilePanel">
   <button class="close-btn" id="closePanel" aria-label="Close menu">×</button>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#online-therapy">Online Therapy</a>
-  <a href="#areas">Areas of Practice</a>
-  <a href="#services">Services</a>
-  <a href="#blog">Blog</a>
-  <a href="#contact">Contact</a>
+  <a aria-current="page" href="/en/">Home</a>
+  <a href="/en/about/">About</a>
+  <a href="/en/online-therapy/">Online Therapy</a>
+  <a href="/en/areas/">Areas of Practice</a>
+  <a href="/en/services/">Services</a>
+  <a href="/en/blog/">Blog</a>
+  <a href="/en/contact/">Contact</a>
 </dialog>
-<main id="content">
-
-<!-- ================= HERO ================= -->
+<main id="content" tabindex="-1">
 <section class="hero page-section active" id="home">
   <svg class="hero-art" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <ellipse cx="230" cy="230" rx="150" ry="188" style="fill:var(--accent-soft)"></ellipse>
@@ -195,12 +201,12 @@
       <h1 class="hero-name">Esnayi İbrahimli Şüküroğlu</h1>
       <p class="lead">I’m a clinical psychologist based in Berlin. I offer online therapy in Turkish for adults.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Request a session</a>
-        <a href="#about" class="btn-ghost">About me</a>
+        <a href="/en/contact/" class="btn-primary">Request a session</a>
+        <a href="/en/about/" class="btn-ghost">About me</a>
       </div>
     </div>
     <div class="hero-photo-frame">
-      <img id="heroPhoto" fetchpriority="high" width="900" height="1125" src="../assets/images/esnayi-ibrahimli-portre.jpg" alt="Esnayi İbrahimli Şüküroğlu — Clinical Psychologist and Psychotherapist">
+      <img id="heroPhoto" fetchpriority="high" width="900" height="1125" src="/assets/images/esnayi-ibrahimli-portre.jpg" alt="Esnayi İbrahimli Şüküroğlu — Clinical Psychologist and Psychotherapist">
     </div>
   </div>
   <div class="wrap">
@@ -209,344 +215,10 @@
       <p>My journey in psychotherapy has been shaped by different clinical settings, psychotherapy centers, long-term professional training, and the life stories of many different people.</p>
       <p>Today, my work draws on several psychotherapy orientations, with psychodynamic and existential perspectives holding a significant place. In the therapeutic process, I care not only about the difficulties a person is facing, but also about how they make sense of their own life story, their relational dynamics, recurring patterns, and the therapeutic relationship built within the therapy room.</p>
       <p>The themes of belonging, identity, a sense of foreignness, cultural adaptation, and rebuilding a life — which often accompany the experience of migration and expat life — are also among the themes I work with.</p>
-      <a class="btn-ghost" href="#areas">Areas of practice →</a>
+      <a class="btn-ghost" href="/en/areas/">Areas of practice →</a>
     </div>
   </div>
 </section>
-
-<!-- ================= ABOUT ================= -->
-<section class="page-section" id="about">
-  <div class="wrap">
-    <div class="about-center">
-    <h2 class="eyebrow eyebrow-lg">About Me</h2>
-    <div class="about-grid">
-      <div class="about-text">
-        <div class="about-photo"><img loading="lazy" src="../assets/images/esnayi-ibrahimli-hakkimda.jpg" alt="Esnayi İbrahimli Şüküroğlu — clinical psychologist offering online therapy from Berlin"></div>
-        <h3>Clinical Psychologist, Psychotherapist</h3>
-        <p>During her undergraduate studies in psychology, she gained one of her first clinical experiences through a clinical psychology internship at the French Lape Hospital in Istanbul. Following this experience, she began her adult-focused Clinical Psychology master's program at Üsküdar University, which she completed with honors. During her master's studies, between 2018 and 2020, she conducted individual psychotherapy work with university students under supervision at Üsküdar University's Psychological Counseling Unit, while also gaining clinical experience at NPİSTANBUL Brain Hospital. Her master's thesis focused on adults receiving treatment for alcohol and substance use disorders.</p>
-        <p>A significant part of her professional development has been in Cognitive Therapy and Schema Therapy. She worked with Dr. Emel Stroup, a Beck Institute faculty member and its representative in Turkey; during her time as her assistant, she took an active role within CBTiSTANBUL in organizing training and workshops for psychologists and clinicians, preparing professional content, and various clinical training initiatives. During this period, she completed Beck-oriented Cognitive Therapy training in depression, anxiety disorders, obsessive-compulsive disorder, exposure and response prevention (ERP), post-traumatic stress disorder, and clinical assessment.</p>
-        <p>In Schema Therapy, she completed the International Society of Schema Therapy (ISST)-approved Schema Therapy training program delivered by Dr. Alp Karaosmanoğlu. As part of her professional development, she also attended trainings and congress sessions by internationally recognized clinicians and researchers such as Dr. Judith Beck, Prof. Dr. David Veale, Dr. Gregoris Simos, and Dr. Christine Padesky. She has completed the Foundational Training in Dynamic Psychotherapy given by Prof. Dr. Doğan Şahin.</p>
-        <p>She worked with adults at various psychotherapy and psychological counseling centers in Istanbul, conducting clinical work particularly on anxiety, depression, interpersonal relationships, and recurring life patterns.</p>
-        <p>She currently lives and continues her professional work in Berlin. In Berlin, she works with adults as a psychological specialist in the field of psychosocial support, while also continuing her individual work with adult clients online. In her work, she takes Dynamic Psychotherapy as her foundation, drawing on existential and schema therapy perspectives as well, forming a holistic approach. She values addressing the difficulties a person experiences not only through their current symptoms, but within the context of their life story, early experiences, relational patterns, unmet emotional needs, inner conflicts, and the meaning they give to their life.</p>
-            </div>
-    </div>
-    </div>
-
-    <!-- Workshops & Presentations -->
-    <div class="cv-block">
-      <span class="eyebrow">Workshops & Presentations</span>
-      <p class="cv-intro">She has taken part as a speaker in the following trainings and workshops, delivering the presentations herself.</p>
-      <div class="cv-list">
-        <div class="cv-item">
-          <span class="cv-date">Jul 26, 2022</span>
-          <div>
-            <h4>Anger and Suicide</h4>
-            <p>Spoke at an online workshop titled "Anger and Suicide" for psychology students.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">Jun 1, 2022</span>
-          <div>
-            <h4>Challenges Therapists Face in CBT</h4>
-            <p>Spoke at a workshop held together with Assoc. Prof. Dr. Murat Artıran at the Institute of Rational Psychology.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">Jul 3, 2021</span>
-          <div>
-            <h4>The Grieving Process and Working with Grief as a Clinician</h4>
-            <p>Presented at a webinar for mental health professionals held by CBTiSTANBUL, on the grieving process and psychotherapeutic approaches for clinicians working with grief.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">Jan 8, 2021</span>
-          <div>
-            <h4>Nocturnal Panic Attacks: Assessment and CBT Treatment</h4>
-            <p>Delivered a workshop presentation, together with Dr. Emel Stroup (ABPP, BICBT-CC, ACT), Beck Institute faculty member and its representative in Turkey, on the assessment and Cognitive Therapy treatment of nocturnal panic attacks.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">Dec 4, 2020</span>
-          <div>
-            <h4>CBT in Suicidal Behavior</h4>
-            <p>Delivered a training presentation for mental health professionals on assessing and addressing suicidal behavior from a Cognitive Therapy perspective.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Conferences & Continuing Education -->
-    <div class="cv-block">
-      <span class="eyebrow">Selected Conferences, Workshops & Professional Development</span>
-      <p class="cv-intro">Selected trainings, congresses, and workshops attended as part of her professional development.</p>
-      <div class="cv-list">
-        <div class="cv-item">
-          <span class="cv-date">June 2026</span>
-          <div>
-            <h4>"What Can I Expect from a (Lacanian) Psychoanalysis?"</h4>
-            <p>Vicente Palomera · The NLS Initiative Berlin · IPU Berlin</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">May 4, 2024</span>
-          <div>
-            <h4>II. Schema Therapy Workshop Days</h4>
-            <p>ISST Approved Continuing Education Program · 3 hours / 3 CE credits · Bahar Köse & Marsha Blank</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">Sep 29–Oct 2, 2022</span>
-          <div>
-            <h4>III. International Congress on Cognitive Behavioral Psychotherapies</h4>
-            <p>Ankara</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">Oct 1–3, 2020</span>
-          <div>
-            <h4>II. Cognitive Behavioral Therapies Congress</h4>
-            <p>Istanbul · Attended selected clinical sessions by Judith Beck, David Veale, Gregoris Simos, Emel Stroup, and Christine Padesky</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">May 10–11, 2018</span>
-          <div>
-            <h4>International Psychoanalysis Conference</h4>
-            <p>Transcultural Aspects of Psychoanalysis: Theory and Methods</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Volunteer Work -->
-    <div class="cv-block">
-      <span class="eyebrow">Volunteer Work</span>
-      <p class="cv-intro">Alongside her professional work, she has also volunteered in psychosocial support efforts during disasters and crises.</p>
-      <div class="cv-list">
-        <div class="cv-item">
-          <span class="cv-date">2023</span>
-          <div>
-            <h4>Hatay Earthquake — Psychological First Aid Efforts</h4>
-            <p>Following the 2023 Kahramanmaraş earthquakes, volunteered as a clinical psychologist in a psychological first-aid project for individuals affected by the earthquake in the Defne district of Hatay. The work was carried out together with Mahir Yeşildal and Prof. Dr. Arif Verimli.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">2021</span>
-          <div>
-            <h4>Marmaris Forest Fires — Clinical Psychologist, World Human Relief (WHR)</h4>
-            <p>Volunteered as a clinical psychologist and co-coordinator within World Human Relief (WHR), founded by Prof. Dr. Ayten Zara, in field efforts following the 2021 Marmaris forest fires. Took part in trauma-focused psychosocial support work for people affected by the disaster; conducted psychoeducation on acute stress and post-traumatic stress reactions, and contributed to field coordination.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= ONLINE THERAPY ================= -->
-<section class="section-alt page-section" id="online-therapy">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Online Psychological Support</span>
-      <h2>Wherever you are, a <em>consistent</em> and secure space to talk.</h2>
-      <p>From Germany, through secure video calls, I work with individuals living in Turkey or abroad.</p>
-    </div>
-    <div class="online-grid">
-      <div class="online-points">
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Secure video calls</h4>
-            <p>Sessions take place at a pre-scheduled appointment time, through a video-call infrastructure that prioritizes confidentiality.</p>
-          </div>
-        </div>
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Different countries and time zones</h4>
-            <p>It doesn't matter whether you live in Turkey or abroad — appointments are scheduled according to whichever time zone works for you.</p>
-          </div>
-        </div>
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>A consistent session rhythm</h4>
-            <p>In the first meeting, we assess your needs together, then plan regular sessions at a frequency that suits you.</p>
-          </div>
-        </div>
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Confidentiality</h4>
-            <p>The content of our sessions stays between you and me, within the framework of professional confidentiality principles.</p>
-          </div>
-        </div>
-      </div>
-      <div class="about-portrait" style="aspect-ratio:1/1;">
-        <div class="initials">Online<br>Session</div>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:56px;">
-      <a href="#contact" class="btn-primary">Get in touch</a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= AREAS ================= -->
-<section class="page-section" id="areas">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="eyebrow eyebrow-lg">Areas of Practice</h2>
-    </div>
-    <div class="areas-groups">
-      <div class="area-group">
-        <h3>Anxiety and Distressing Symptoms</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Panic and intense anxiety</li>
-          <li><span class="breath-dot"></span>Social anxiety</li>
-          <li><span class="breath-dot"></span>Obsessive-compulsive symptoms</li>
-          <li><span class="breath-dot"></span>Difficulties following trauma</li>
-        </ul>
-      </div>
-      <div class="area-group">
-        <h3>Mood and Emotional Difficulties</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Depressive periods and mood difficulties</li>
-          <li><span class="breath-dot"></span>Intense feelings of guilt and worthlessness</li>
-          <li><span class="breath-dot"></span>Anger and difficulties with emotion regulation</li>
-          <li><span class="breath-dot"></span>Stress and challenging periods of life</li>
-        </ul>
-      </div>
-      <div class="area-group">
-        <h3>Relationships and Recurring Patterns</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Recurring relationship cycles</li>
-          <li><span class="breath-dot"></span>Difficulties in interpersonal relationships</li>
-          <li><span class="breath-dot"></span>Sense of self and personality patterns</li>
-        </ul>
-      </div>
-      <div class="area-group">
-        <h3>Life Transitions, Loss and Identity</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Loss and grief</li>
-          <li><span class="breath-dot"></span>Identity and belonging</li>
-          <li><span class="breath-dot"></span>Migration, cultural adjustment and rebuilding a life</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-  <div class="wrap shortcuts"><a class="btn-ghost" href="#online-therapy">How online therapy works →</a><a class="btn-ghost" href="#contact">Request a session →</a></div>
-</section>
-
-<!-- ================= SERVICES ================= -->
-<section class="section-alt page-section" id="services">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="eyebrow eyebrow-lg">Services</h2>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-visual"><img loading="lazy" src="../assets/images/supervizyon-destegi.jpg" alt="Supervision support"></div>
-        <span class="tag">For colleagues</span>
-        <h3>Supervision Support</h3>
-        <p>Supervision sessions for fellow clinicians, focused on case review and professional development.</p>
-        <a href="mailto:info@esnayiibrahimli.com" class="btn-ghost">Get in touch</a>
-      </div>
-      <div class="service-card">
-        <div class="service-visual"><img loading="lazy" src="../assets/images/bireysel-terapi.jpg" alt="A warm, secure setting for individual online therapy sessions"></div>
-        <span class="tag">For clients</span>
-        <h3>Individual Therapy</h3>
-        <p>A one-on-one online therapy process that moves at your own pace, through regular sessions.</p>
-        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="btn-ghost">Request an appointment</a>
-      </div>
-      <div class="service-card">
-        <div class="service-visual">
-          <img loading="lazy" src="../assets/images/kurumsal-danismanlik-workshop.jpg" alt="Corporate consulting and workshops">
-        </div>
-        <span class="tag">For organizations</span>
-        <h3>Corporate Consulting & Workshops</h3>
-        <p>Consulting and workshops for organizations, focused on mental health awareness, stress management, and communication.</p>
-        <a href="mailto:info@esnayiibrahimli.com" class="btn-ghost">Request a proposal</a>
-      </div>
-    </div>
-  </div>
-  <div class="wrap shortcuts"><a class="btn-ghost" href="#online-therapy">How online therapy works →</a><a class="btn-ghost" href="#contact">Request a session →</a></div>
-</section>
-
-<!-- ================= BLOG ================= -->
-<section class="page-section" id="blog">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Blog</span>
-      <h2>Articles</h2>
-    </div>
-    <div class="blog-empty">
-      <h3>Coming soon</h3>
-      <p>Articles on mental health, the therapy process, and everyday life will be published here.</p>
-    </div>
-  </div>
-  <div class="wrap shortcuts"><a class="btn-ghost" href="#online-therapy">How online therapy works →</a><a class="btn-ghost" href="#areas">Areas of practice →</a></div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section class="section-alt page-section" id="contact">
-  <div class="wrap">
-    <div class="contact-grid">
-      <div>
-        <span class="eyebrow">Contact</span>
-        <h2 style="font-size:clamp(26px,3vw,34px); font-weight:400;">Write to book an appointment or ask a question.</h2>
-        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="btn-primary" style="display:inline-block; margin:22px 0 8px;">Message on WhatsApp</a>
-        <p class="form-note" style="margin-bottom:22px;">For the fastest response, you can reach out via WhatsApp. Or fill out the form below.</p>
-        <div class="contact-list">
-          <div class="contact-row">
-            <span class="label">WhatsApp</span>
-            <a class="value" href="https://wa.me/905050251472" target="_blank" rel="noopener">+90 505 025 14 72</a>
-          </div>
-          <div class="contact-row">
-            <span class="label">Email</span>
-            <a class="value" href="mailto:info@esnayiibrahimli.com">info@esnayiibrahimli.com</a>
-          </div>
-          <div class="contact-row">
-            <span class="label">Location</span>
-            <span class="value">Germany-based · Online</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="contact-form-wrap">
-      <h3>Application Form</h3>
-      <p class="form-note" style="margin-top:-10px; margin-bottom:24px;">You will receive a response to your request as soon as possible.</p>
-      <p class="form-note">Name and email are required. Please leave sensitive health information out of your message. <a href="/#kvkk">Privacy notice (Turkish)</a></p>
-      <form method="post" action="/api/contact" id="contactForm" class="contact-form" novalidate>
-        <div class="form-row">
-          <label for="cf-name">Full Name</label>
-          <input type="text" id="cf-name" name="name" required minlength="2" maxlength="200" autocomplete="name">
-        </div>
-        <div class="form-row">
-          <label for="cf-email">Email</label>
-          <input type="email" id="cf-email" name="email" required maxlength="320" autocomplete="email">
-        </div>
-        <div class="form-row">
-          <label for="cf-phone">Phone (optional)</label>
-          <input type="tel" id="cf-phone" name="phone" maxlength="50" autocomplete="tel">
-        </div>
-        <div class="form-row">
-          <label for="cf-message">Your Message (optional)</label>
-          <textarea id="cf-message" name="message" rows="5" maxlength="5000"></textarea>
-        </div>
-        <div class="hp-field" aria-hidden="true">
-          <label for="cf-website">Your website</label>
-          <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="cf-turnstile" data-size="flexible" data-sitekey="0x4AAAAAAGkUBmtQsuzB8ZyA" data-theme="light"></div>
-        <button type="submit" class="btn-primary">Send</button>
-        <p class="form-note">Your message is sent directly from this page; no separate email app will open.</p>
-      </form>
-      <p id="cf-status" role="status" tabindex="-1" class="form-status" hidden></p>
-    </div>
-  </div>
-</section>
-
 </main>
 <footer>
   <div class="wrap footer-grid">
@@ -567,13 +239,14 @@
     </div>
     <div class="footer-links">
       <div class="footer-heading">Pages</div>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#online-therapy">Online Therapy</a>
-      <a href="#areas">Areas of Practice</a>
-      <a href="#services">Services</a>
-      <a href="#blog">Blog</a>
-      <a href="#contact">Contact</a>
+      <a aria-current="page" href="/en/">Home</a>
+      <a href="/en/about/">About</a>
+      <a href="/en/online-therapy/">Online Therapy</a>
+      <a href="/en/areas/">Areas of Practice</a>
+      <a href="/en/services/">Services</a>
+      <a href="/en/faq/">Frequently asked questions</a>
+      <a href="/en/blog/">Blog</a>
+      <a href="/en/contact/">Contact</a>
     </div>
     <div class="footer-links">
       <div class="footer-heading">Contact</div>
@@ -584,8 +257,8 @@
   <div class="wrap footer-bottom">
     <div class="fcopy">&copy; <span id="year"></span> Esnayi İbrahimli Şüküroğlu. All rights reserved.</div>
     <div style="display:flex; gap:20px;">
-      <a href="/#impressum" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Impressum</a>
-      <a href="/#kvkk" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Privacy Notice</a>
+      <a href="/impressum/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Impressum</a>
+      <a href="/kvkk/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Privacy Notice</a>
     </div>
   </div>
 </footer>
@@ -597,120 +270,6 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  /* ---------- contact form ---------- */
-  const contactForm = document.getElementById('contactForm');
-  if(contactForm){
-    const cfSubmitBtn = contactForm.querySelector('button[type="submit"]');
-    const cfStatus = document.getElementById('cf-status');
-    const cfLoadedAt = Date.now();
-    let cfSubmitting = false;
-
-    const CF_ERROR_MESSAGES = {
-      invalid_name: 'Please enter your full name.',
-      invalid_email: 'Please enter a valid email address.',
-      invalid_phone: 'The phone number entered looks too long.',
-      invalid_message: 'Please limit your message to 5000 characters.',
-      captcha_missing: 'Please wait for the verification box to load and try again.',
-      captcha_failed: 'The robot verification failed. Please try again.',
-      send_failed: 'Your message could not be sent.',
-      server_error: 'An unexpected server error occurred.'
-    };
-
-    function cfShowStatus(kind, text){
-      cfStatus.hidden = false;
-      cfStatus.className = 'form-status ' + kind;
-      cfStatus.textContent = text;
-      if (!contactForm.querySelector('[aria-invalid]')) cfStatus.focus();
-    }
-
-    function cfResetTurnstile(){
-      if (window.turnstile && typeof window.turnstile.reset === 'function') {
-        try { window.turnstile.reset(); } catch(err){ /* no-op */ }
-      }
-    }
-
-    contactForm.addEventListener('input', ({target}) => {
-      if (!target.hasAttribute('aria-invalid')) return;
-      target.removeAttribute('aria-invalid');
-      target.removeAttribute('aria-describedby');
-      cfStatus.hidden = true;
-    });
-
-    contactForm.addEventListener('submit', function(e){
-      e.preventDefault();
-      if (cfSubmitting) return;
-
-      const name = document.getElementById('cf-name').value.trim();
-      const email = document.getElementById('cf-email').value.trim();
-      const phone = document.getElementById('cf-phone').value.trim();
-      const message = document.getElementById('cf-message').value.trim();
-      const website = document.getElementById('cf-website').value; // honeypot, should stay empty
-      const turnstileField = contactForm.querySelector('[name="cf-turnstile-response"]');
-      const turnstileToken = turnstileField ? turnstileField.value : '';
-
-      cfStatus.hidden = true;
-
-      const invalid = name.length < 2 ? 'name' :
-        (!email || !contactForm.elements.email.validity.valid || !/^[^@\s]+@[^@\s]+[.][^@\s]+$/.test(email)) ? 'email' : null;
-      contactForm.querySelectorAll('[aria-invalid]').forEach(field => {
-        field.removeAttribute('aria-invalid');
-        field.removeAttribute('aria-describedby');
-      });
-      if(invalid){
-        const field = contactForm.elements[invalid];
-        field.setAttribute('aria-invalid','true');
-        field.setAttribute('aria-describedby','cf-status');
-        cfShowStatus('error', CF_ERROR_MESSAGES['invalid_' + invalid]);
-        field.focus();
-        return;
-      }
-      if(!turnstileToken){
-        cfShowStatus('error', CF_ERROR_MESSAGES.captcha_missing);
-        return;
-      }
-
-      cfSubmitting = true;
-      cfSubmitBtn.disabled = true;
-      const cfOriginalLabel = cfSubmitBtn.textContent;
-      cfSubmitBtn.textContent = 'Sending…';
-
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 25000);
-      fetch('/api/contact', {
-        signal: controller.signal,
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, phone, message, website, ts: cfLoadedAt, turnstileToken })
-      })
-      .then(function(res){
-        return res.json().catch(function(){ return {}; }).then(function(payload){
-          return { httpOk: res.ok, payload: payload };
-        });
-      })
-      .then(function(result){
-        if(result.httpOk && result.payload && result.payload.ok){
-          contactForm.reset();
-          contactForm.hidden = true;
-          cfShowStatus('success', 'Your request has been sent. We will get back to you as soon as possible.');
-          return;
-        }
-        const code = result.payload && result.payload.error;
-        cfSubmitting = false;
-        cfSubmitBtn.disabled = false;
-        cfSubmitBtn.textContent = cfOriginalLabel;
-        cfResetTurnstile();
-        cfShowStatus('error', (code && CF_ERROR_MESSAGES[code]) || 'Your message could not be sent. Please try again.');
-      })
-      .catch(function(){
-        cfSubmitting = false;
-        cfSubmitBtn.disabled = false;
-        cfSubmitBtn.textContent = cfOriginalLabel;
-        cfResetTurnstile();
-        cfShowStatus('error', 'A connection problem prevented sending. Please try again, or reach out via WhatsApp / email.');
-      }).finally(() => clearTimeout(timeout));
-    });
-  }
 </script>
-
 </body>
 </html>

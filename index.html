@@ -45,7 +45,7 @@ document.addEventListener('click', function (event) {
    sunucu (Cloudflare Worker) başvuruyu başarıyla aldığını doğruladığında,
    sayfa altındaki form gönderim kodu içinden tetikleniyor. */
 </script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Berlin’de Türkçe Online Terapi | Esnayi İbrahimli Şüküroğlu</title>
 <meta name="google-site-verification" content="tDn50vp-9pNvOGZj0sVvLC7WP42arfuaOo_-UybI8p4" />
@@ -59,8 +59,7 @@ document.addEventListener('click', function (event) {
 <meta property="og:image:alt" content="Esnayi İbrahimli Şüküroğlu">
 <meta name="twitter:image:alt" content="Esnayi İbrahimli Şüküroğlu">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -77,14 +76,17 @@ document.addEventListener('click', function (event) {
       }
     },
     {
+      "@id": "https://esnayiibrahimli.com/#page",
       "@type": "ProfilePage",
-      "@id": "https://esnayiibrahimli.com/#profile",
       "url": "https://esnayiibrahimli.com/",
       "name": "Berlin’de Türkçe Online Terapi | Esnayi İbrahimli Şüküroğlu",
       "description": "Berlin merkezli klinik psikolog Esnayi İbrahimli Şüküroğlu, yetişkinlere Türkçe online terapi, uzmanlara süpervizyon ve kurumlara danışmanlık sunuyor.",
       "inLanguage": "tr",
       "isPartOf": {
         "@id": "https://esnayiibrahimli.com/#website"
+      },
+      "about": {
+        "@id": "https://esnayiibrahimli.com/#person"
       },
       "mainEntity": {
         "@id": "https://esnayiibrahimli.com/#person"
@@ -113,7 +115,9 @@ document.addEventListener('click', function (event) {
             "name": "Türkçe online bireysel terapi",
             "provider": {
               "@id": "https://esnayiibrahimli.com/#person"
-            }
+            },
+            "url": "https://esnayiibrahimli.com/bireysel-terapi/",
+            "@id": "https://esnayiibrahimli.com/bireysel-terapi/#service"
           }
         },
         {
@@ -123,7 +127,9 @@ document.addEventListener('click', function (event) {
             "name": "Süpervizyon desteği",
             "provider": {
               "@id": "https://esnayiibrahimli.com/#person"
-            }
+            },
+            "url": "https://esnayiibrahimli.com/supervizyon/",
+            "@id": "https://esnayiibrahimli.com/supervizyon/#service"
           }
         },
         {
@@ -133,14 +139,15 @@ document.addEventListener('click', function (event) {
             "name": "Kurumsal danışmanlık",
             "provider": {
               "@id": "https://esnayiibrahimli.com/#person"
-            }
+            },
+            "url": "https://esnayiibrahimli.com/kurumsal-danismanlik/",
+            "@id": "https://esnayiibrahimli.com/kurumsal-danismanlik/#service"
           }
         }
       ]
     }
   ]
-}
-</script>
+}</script>
 <noscript><style>.page-section { display: block !important; }</style></noscript>
 
 <!-- Open Graph -->
@@ -159,16 +166,17 @@ document.addEventListener('click', function (event) {
 <meta name="twitter:image" content="https://esnayiibrahimli.com/assets/images/esnayi-ibrahimli-portre.jpg">
 
 <!-- Favicon -->
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
-<link rel="apple-touch-icon" href="assets/images/favicon-180.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/images/favicon-180.png">
 
 <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=20261220">
-<script defer src="/assets/site.js?v=20261220"></script>
+<link rel="stylesheet" href="/assets/site.css?v=pages1">
+<script defer src="/assets/site.js?v=pages1"></script>
 <noscript><style>header{position:relative}.menu-toggle,.contact-form-wrap{display:none}.nav-links{display:flex;flex-wrap:wrap}nav{flex-wrap:wrap}</style></noscript>
+<script type="application/json" id="legacy-routes">{"ana-sayfa": "/", "hakkimda": "/hakkimda/", "online-terapi": "/online-terapi/", "calisma-alanlarim": "/calisma-alanlarim/", "hizmetler": "/hizmetler/", "iletisim": "/iletisim/", "blog": "/blog/", "kvkk": "/kvkk/", "impressum": "/impressum/", "etkinlikler": "/hizmetler/#etkinlikler"}</script>
 </head>
 <body>
 <a class="skip" href="#content">İçeriğe geç</a>
@@ -198,33 +206,31 @@ document.addEventListener('click', function (event) {
     </div>
   </div>
   <nav aria-label="Ana menü">
-    <a href="#ana-sayfa" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
+    <a aria-current="page" href="/" class="logo">Esnayi İbrahimli <span>Şüküroğlu</span></a>
     <div class="nav-links">
-      <a href="#ana-sayfa">Ana Sayfa</a>
-      <a href="#hakkimda">Hakkımda</a>
-      <a href="#online-terapi">Online Terapi</a>
-      <a href="#calisma-alanlarim">Çalışma Alanlarım</a>
-      <a href="#hizmetler">Hizmetler</a>
-      <a href="#blog">Blog</a>
+      <a aria-current="page" href="/">Ana Sayfa</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/online-terapi/">Online Terapi</a>
+      <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/blog/">Blog</a>
     </div>
-    <a href="#iletisim" class="nav-cta">Randevu Talebi</a>
+    <a href="/iletisim/" class="nav-cta">Randevu Talebi</a>
     <button class="menu-toggle" id="menuToggle" aria-haspopup="dialog" aria-controls="mobilePanel" aria-expanded="false" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
   </nav>
 </header>
 
 <dialog aria-label="Ana menü" class="mobile-panel" id="mobilePanel">
   <button class="close-btn" id="closePanel" aria-label="Menüyü kapat">×</button>
-  <a href="#ana-sayfa">Ana Sayfa</a>
-  <a href="#hakkimda">Hakkımda</a>
-  <a href="#online-terapi">Online Terapi</a>
-  <a href="#calisma-alanlarim">Çalışma Alanlarım</a>
-  <a href="#hizmetler">Hizmetler</a>
-  <a href="#blog">Blog</a>
-  <a href="#iletisim">İletişim</a>
+  <a aria-current="page" href="/">Ana Sayfa</a>
+  <a href="/hakkimda/">Hakkımda</a>
+  <a href="/online-terapi/">Online Terapi</a>
+  <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+  <a href="/hizmetler/">Hizmetler</a>
+  <a href="/blog/">Blog</a>
+  <a href="/iletisim/">İletişim</a>
 </dialog>
-<main id="content">
-
-<!-- ================= HERO ================= -->
+<main id="content" tabindex="-1">
 <section class="hero page-section active" id="ana-sayfa">
   <svg class="hero-art" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <ellipse cx="230" cy="230" rx="150" ry="188" style="fill:var(--accent-soft)"></ellipse>
@@ -238,12 +244,12 @@ document.addEventListener('click', function (event) {
       <h1 class="hero-name">Esnayi İbrahimli Şüküroğlu</h1>
       <p class="lead">Berlin merkezli bir klinik psikolog olarak yetişkinlere Türkçe online terapi sunuyorum.</p>
       <div class="hero-actions">
-        <a href="#iletisim" class="btn-primary">Randevu talep et</a>
-        <a href="#hakkimda" class="btn-ghost">Hakkımda</a>
+        <a href="/iletisim/" class="btn-primary">Randevu talep et</a>
+        <a href="/hakkimda/" class="btn-ghost">Hakkımda</a>
       </div>
     </div>
     <div class="hero-photo-frame">
-      <img id="heroPhoto" fetchpriority="high" width="900" height="1125" src="assets/images/esnayi-ibrahimli-portre.jpg" alt="Esnayi İbrahimli Şüküroğlu — Klinik Psikolog ve Psikoterapist">
+      <img id="heroPhoto" fetchpriority="high" width="900" height="1125" src="/assets/images/esnayi-ibrahimli-portre.jpg" alt="Esnayi İbrahimli Şüküroğlu — Klinik Psikolog ve Psikoterapist">
     </div>
   </div>
   <div class="wrap">
@@ -254,446 +260,10 @@ document.addEventListener('click', function (event) {
       <p>Göç ve expat deneyiminin beraberinde getirebildiği aidiyet, kimlik, yabancılık hissi, kültürel uyum ve yeniden bir yaşam kurma süreçleri de çalışmalarımda yer verdiğim temalar arasında.</p>
       <p class="hero-tagline">"Dünyaya fırlatılmış olsak da, bize düşen kendi yaşamımızı üstlenmek ve hayatımızın sorumluluğunu almaktır."</p>
       <p class="lead lead-italic">Heidegger ve Nietzsche'den ilhamla.</p>
-      <a class="btn-ghost" href="#calisma-alanlarim">Çalışma alanlarım →</a>
+      <a class="btn-ghost" href="/calisma-alanlarim/">Çalışma alanlarım →</a>
     </div>
   </div>
 </section>
-
-<!-- ================= ABOUT ================= -->
-<section class="page-section" id="hakkimda">
-  <div class="wrap">
-    <div class="about-center">
-    <h2 class="eyebrow eyebrow-lg">Hakkımda</h2>
-    <div class="about-grid">
-      <div class="about-text">
-        <div class="about-photo"><img loading="lazy" src="assets/images/esnayi-ibrahimli-hakkimda.jpg" alt="Esnayi İbrahimli Şüküroğlu — Berlin'de online terapi hizmeti veren klinik psikolog"></div>
-        <h3>Klinik Psikolog, Psikoterapist</h3>
-        <p>Psikoloji lisans eğitimi sırasında klinik psikoloji alanındaki ilk deneyimlerinden birini İstanbul Fransız Lape Hastanesi'nde gerçekleştirdiği klinik psikoloji stajıyla edindi. Bu deneyimin ardından Üsküdar Üniversitesi'nde yetişkin odaklı Klinik Psikoloji yüksek lisans eğitimine başladı ve yüksek lisansını onur derecesiyle tamamladı. Yüksek lisans sürecinde 2018-2020 yılları arasında Üsküdar Üniversitesi Psikolojik Danışmanlık Birimi'nde süpervizyon kapsamında üniversite öğrencileriyle bireysel psikoterapi çalışmaları yürüttü; aynı dönemde NPİSTANBUL Beyin Hastanesi'nde klinik deneyim kazandı. Yüksek lisans tez çalışmasını alkol ve madde kullanım bozukluğu nedeniyle tedavi gören yetişkinlerle gerçekleştirdi.</p>
-        <p>Mesleki gelişiminin önemli bir bölümünü Kognitif Terapi ve Şema Terapi alanlarında sürdürdü. Beck Institute öğretim üyesi ve Türkiye temsilcisi Dr. Emel Stroup ile çalıştı; asistanlığı süresince CBTiSTANBUL bünyesinde psikolog ve klinisyenlere yönelik eğitim ve workshopların organizasyonunda, mesleki içeriklerin hazırlanmasında ve çeşitli klinik eğitim çalışmalarında aktif rol aldı. Bu süreçte depresyon, anksiyete bozuklukları, obsesif kompulsif bozukluk, maruz bırakma ve tepki önleme (ERP), travma sonrası stres bozukluğu ve klinik değerlendirme alanlarında Beck yönelimli Kognitif Terapi eğitimlerini tamamladı.</p>
-        <p>Şema Terapi alanında Dr. Alp Karaosmanoğlu tarafından verilen, International Society of Schema Therapy (ISST) onaylı Şema Terapi eğitim programını tamamladı. Mesleki gelişim sürecinde Dr. Judith Beck, Prof. Dr. David Veale, Dr. Gregoris Simos ve Dr. Christine Padesky gibi uluslararası alanda tanınan klinisyen ve araştırmacıların eğitimlerine ve kongre oturumlarına da katıldı. Prof. Dr. Doğan Şahin tarafından verilen Dinamik Psikoterapi Temel Eğitimini tamamlamıştır.</p>
-        <p>İstanbul'da çeşitli psikoterapi ve psikolojik danışmanlık merkezlerinde yetişkinlerle çalıştı; özellikle kaygı, depresyon, kişilerarası ilişkiler ve tekrar eden yaşam örüntüleri üzerine klinik çalışmalar yürüttü.</p>
-        <p>Şu anda yaşamını ve mesleki çalışmalarını Berlin'de sürdürmektedir. Berlin'de psikososyal destek alanında psikolojik uzman olarak yetişkinlerle çalışmakta; bunun yanı sıra online olarak yetişkin danışanlarla bireysel çalışmalarına devam etmektedir. Çalışmalarında Dinamik Psikoterapiyi temel alırken, varoluşçu ve şema terapi perspektiflerden de beslenen bütüncül bir yaklaşım benimsemektedir. Kişinin yaşadığı güçlükleri yalnızca mevcut belirtiler üzerinden değil; yaşam öyküsü, erken dönem deneyimleri, ilişkisel örüntüleri, karşılanmamış duygusal ihtiyaçları, içsel çatışmaları ve yaşamına yüklediği anlam çerçevesinde ele almayı önemsemektedir.</p>
-            </div>
-    </div>
-    </div>
-
-    <!-- Workshops & Presentations -->
-    <div class="cv-block">
-      <span class="eyebrow">Workshoplar & Sunumlar</span>
-      <p class="cv-intro">Aşağıdaki eğitim ve workshoplarda konuşmacı olarak yer almış, sunumları kendisi gerçekleştirmiştir.</p>
-      <div class="cv-list">
-        <div class="cv-item">
-          <span class="cv-date">26 Temmuz 2022</span>
-          <div>
-            <h4>Öfke ve İntihar</h4>
-            <p>Psikoloji öğrencilerine yönelik online olarak gerçekleştirilen "Öfke ve İntihar" başlıklı workshopta konuşmacı olarak yer aldı.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">1 Haziran 2022</span>
-          <div>
-            <h4>CBT'de Terapistlerin Karşılaştığı Zorluklar</h4>
-            <p>Rasyonel Psikoloji Enstitüsü bünyesinde Doç. Dr. Murat Artıran ile birlikte gerçekleştirilen workshopta konuşmacı olarak yer aldı.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">3 Temmuz 2021</span>
-          <div>
-            <h4>Yas Süreci ve Klinisyenler İçin Yasla Çalışmak</h4>
-            <p>CBTiSTANBUL bünyesinde ruh sağlığı profesyonellerine yönelik gerçekleştirilen webinarda, yas süreci ve yasla çalışan klinisyenlere yönelik psikoterapötik yaklaşımlar üzerine sunum gerçekleştirmiştir.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">8 Ocak 2021</span>
-          <div>
-            <h4>Nokturnal Panik Ataklar: Değerlendirme ve CBT Tedavisi</h4>
-            <p>Beck Institute öğretim üyesi ve Türkiye temsilcisi Dr. Emel Stroup (ABPP, BICBT-CC, ACT) ile birlikte nokturnal panik atakların değerlendirilmesi ve Kognitif Terapi çerçevesinde ele alınmasına yönelik workshop sunumu gerçekleştirdi.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">4 Aralık 2020</span>
-          <div>
-            <h4>İntihar Davranışında CBT</h4>
-            <p>İntihar davranışının Kognitif Terapi perspektifinden değerlendirilmesi ve ele alınmasına yönelik, ruh sağlığı profesyonellerine yönelik eğitim sunumu gerçekleştirdi.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Conferences & Continuing Education -->
-    <div class="cv-block">
-      <span class="eyebrow">Seçili Kongreler, Çalıştaylar & Mesleki Gelişim</span>
-      <p class="cv-intro">Mesleki gelişimi kapsamında katılımcı olarak yer aldığı seçili eğitim, kongre ve çalıştaylar.</p>
-      <div class="cv-list">
-        <div class="cv-item">
-          <span class="cv-date">Haziran 2026</span>
-          <div>
-            <h4>"What Can I Expect from a (Lacanian) Psychoanalysis?"</h4>
-            <p>Vicente Palomera · The NLS Initiative Berlin · IPU Berlin</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">4 Mayıs 2024</span>
-          <div>
-            <h4>II. Schema Therapy Workshop Days</h4>
-            <p>ISST Approved Continuing Education Program · 3 saat / 3 CE kredisi · Bahar Köse & Marsha Blank</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">29 Eylül–2 Ekim 2022</span>
-          <div>
-            <h4>III. Uluslararası Katılımlı Kognitif Davranışçı Psikoterapiler Kongresi</h4>
-            <p>Ankara</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">1–3 Ekim 2020</span>
-          <div>
-            <h4>II. Kognitif Davranışçı Terapiler Kongresi</h4>
-            <p>İstanbul · Judith Beck, David Veale, Gregoris Simos, Emel Stroup ve Christine Padesky'nin seçili klinik oturumlarına katılım</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">10–11 Mayıs 2018</span>
-          <div>
-            <h4>International Psychoanalysis Conference</h4>
-            <p>Transcultural Aspects of Psychoanalysis: Theory and Methods</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Volunteer Work -->
-    <div class="cv-block">
-      <span class="eyebrow">Gönüllü Çalışmalar</span>
-      <p class="cv-intro">Mesleki çalışmalarının yanında afet ve kriz dönemlerinde psikososyal destek çalışmalarında da gönüllü olarak görev almıştır.</p>
-      <div class="cv-list">
-        <div class="cv-item">
-          <span class="cv-date">2023</span>
-          <div>
-            <h4>Hatay Depremi — Psikolojik İlk Yardım Çalışmaları</h4>
-            <p>2023 Kahramanmaraş depremlerinin ardından Hatay'ın Defne ilçesinde depremden etkilenen bireylere yönelik gerçekleştirilen psikolojik ilk yardım projesinde klinik psikolog olarak gönüllü görev aldı. Çalışma, Mahir Yeşildal ve Prof. Dr. Arif Verimli ile birlikte yürütüldü.</p>
-          </div>
-        </div>
-        <div class="cv-item">
-          <span class="cv-date">2021</span>
-          <div>
-            <h4>Marmaris Orman Yangınları — Klinik Psikolog, World Human Relief (WHR)</h4>
-            <p>Prof. Dr. Ayten Zara'nın kurucusu olduğu World Human Relief (WHR) bünyesinde, 2021 Marmaris orman yangınlarının ardından yürütülen saha çalışmalarında klinik psikolog ve eş koordinatör olarak gönüllü görev aldı. Afetten etkilenen bireylere yönelik travma odaklı psikososyal destek çalışmalarında yer aldı; akut stres ve travma sonrası stres tepkilerine ilişkin psikoeğitim çalışmaları yürüttü ve saha koordinasyonuna katkı sağladı.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= ONLINE THERAPY ================= -->
-<section class="section-alt page-section" id="online-terapi">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Online Psikolojik Destek</span>
-      <h2>Nerede olursanız olun, <em>düzenli</em> ve güvenli bir görüşme alanı.</h2>
-      <p>Almanya'dan, güvenli video görüşme üzerinden; Türkiye'de veya yurt dışında yaşayan bireylerle çalışıyorum.</p>
-    </div>
-    <div class="online-grid">
-      <div class="online-points">
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Güvenli görüntülü görüşme</h4>
-            <p>Seanslar, gizliliğe önem veren bir video görüşme altyapısı üzerinden, önceden belirlenen randevu saatinde gerçekleşir.</p>
-          </div>
-        </div>
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Farklı ülke ve saat dilimleri</h4>
-            <p>Türkiye'de veya yurt dışında yaşıyor olmanız fark etmiyor; randevular size uygun saat dilimine göre planlanır.</p>
-          </div>
-        </div>
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Düzenli seans akışı</h4>
-            <p>İlk görüşmede ihtiyacınızı birlikte değerlendirir, ardından size uygun sıklıkta düzenli seanslar planlarız.</p>
-          </div>
-        </div>
-        <div class="online-point">
-          <span class="breath-dot"></span>
-          <div>
-            <h4>Gizlilik</h4>
-            <p>Görüşmelerin içeriği, mesleki gizlilik ilkeleri çerçevesinde sizinle benim aramda kalır.</p>
-          </div>
-        </div>
-      </div>
-      <div class="about-portrait" style="aspect-ratio:1/1;">
-        <div class="initials">Çevrimiçi<br>Görüşme</div>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:56px;">
-      <a href="#iletisim" class="btn-primary">Randevu Talebi</a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= AREAS ================= -->
-<section class="page-section" id="calisma-alanlarim">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="eyebrow eyebrow-lg">Çalışma Alanlarım</h2>
-    </div>
-    <div class="areas-groups">
-      <div class="area-group">
-        <h3>Kaygı ve Zorlayıcı Belirtiler</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Panik ve yoğun kaygı</li>
-          <li><span class="breath-dot"></span>Sosyal kaygı</li>
-          <li><span class="breath-dot"></span>Obsesif kompulsif belirtiler</li>
-          <li><span class="breath-dot"></span>Travma sonrası yaşanan güçlükler</li>
-        </ul>
-      </div>
-      <div class="area-group">
-        <h3>Duygudurum ve Duygusal Zorlanmalar</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Depresif dönemler ve duygudurum sorunları</li>
-          <li><span class="breath-dot"></span>Yoğun suçluluk ve değersizlik duyguları</li>
-          <li><span class="breath-dot"></span>Öfke ve duygu düzenleme güçlükleri</li>
-          <li><span class="breath-dot"></span>Stres ve yaşamın zorlayıcı dönemleri</li>
-        </ul>
-      </div>
-      <div class="area-group">
-        <h3>İlişkiler ve Tekrarlayan Örüntüler</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Tekrarlayan ilişki döngüleri</li>
-          <li><span class="breath-dot"></span>Kişilerarası ilişkilerde yaşanan güçlükler</li>
-          <li><span class="breath-dot"></span>Kendilik algısı ve kişilik örüntüleri</li>
-        </ul>
-      </div>
-      <div class="area-group">
-        <h3>Yaşam Geçişleri, Kayıp ve Kimlik</h3>
-        <ul>
-          <li><span class="breath-dot"></span>Kayıp ve yas</li>
-          <li><span class="breath-dot"></span>Kimlik ve aidiyet sorunları</li>
-          <li><span class="breath-dot"></span>Göç, kültürel uyum ve yeniden yaşam kurma</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-  <div class="wrap shortcuts"><a class="btn-ghost" href="#online-terapi">Online terapi nasıl işliyor? →</a><a class="btn-ghost" href="#iletisim">Randevu talep et →</a></div>
-</section>
-
-<!-- ================= SERVICES ================= -->
-<section class="section-alt page-section" id="hizmetler">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="eyebrow eyebrow-lg">Hizmetler</h2>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-visual"><img loading="lazy" src="assets/images/supervizyon-destegi.jpg" alt="Süpervizyon desteği"></div>
-        <span class="tag">Meslektaşlar için</span>
-        <h3>Süpervizyon Desteği</h3>
-        <p>Vaka değerlendirmesi ve mesleki gelişim odaklı, meslektaşlara yönelik süpervizyon görüşmeleri.</p>
-        <a href="mailto:info@esnayiibrahimli.com" class="btn-ghost">Bilgi al</a>
-      </div>
-      <div class="service-card">
-        <div class="service-visual"><img loading="lazy" src="assets/images/bireysel-terapi.jpg" alt="Online bireysel terapi seansı için sıcak ve güvenli görüşme ortamı"></div>
-        <span class="tag">Danışanlar için</span>
-        <h3>Bireysel Terapi</h3>
-        <p>Kendi temponuzda, düzenli seanslarla ilerleyen bire bir online terapi süreci.</p>
-        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="btn-ghost">Randevu talep et</a>
-      </div>
-      <div class="service-card">
-        <div class="service-visual">
-          <img loading="lazy" src="assets/images/kurumsal-danismanlik-workshop.jpg" alt="Kurumsal danışmanlık ve workshop">
-        </div>
-        <span class="tag">Kurumlar için</span>
-        <h3>Kurumsal Danışmanlık & Workshop</h3>
-        <p>Kurumlara özel ruh sağlığı farkındalığı, stres yönetimi ve iletişim odaklı danışmanlık ve atölye çalışmaları.</p>
-        <a href="mailto:info@esnayiibrahimli.com" class="btn-ghost">Teklif iste</a>
-      </div>
-    </div>
-
-    <!-- ===== Workshop & Webinar (geçmiş etkinlikler) ===== -->
-    <div class="events-block" id="etkinlikler">
-      <div class="section-head">
-        <h2 class="eyebrow eyebrow-lg">Workshop &amp; Webinar</h2>
-        <p>Gerçekleştirilen etkinlikler</p>
-      </div>
-      <div class="event-past">
-        <a class="event-poster" href="assets/images/webinar-goc-ve-geride-biraktiklarimiz.jpg" target="_blank" rel="noopener" aria-label="Webinar afişini büyük boyutta aç">
-          <img loading="lazy" src="assets/images/webinar-goc-ve-geride-biraktiklarimiz.jpg" width="1086" height="1448" alt="Webinar afişi: Göç ve Geride Bıraktıklarımız — Klinik Psikolog Esnayi İbrahimli Şüküroğlu ve Klinik Psikolog Sinem Sarıca Katırcıo, 18 Ekim, Zoom.">
-        </a>
-        <div class="event-info">
-          <span class="eyebrow">Online Webinar</span>
-          <h3>Göç ve Geride Bıraktıklarımız</h3>
-          <p>Klinik Psikolog Sinem Sarıca Katırcıo ile birlikte, göçün duygusal yükünü, geride bıraktıklarımızı ve yeni bir yerde tutunmayı konuştuğumuz, herkese açık ücretsiz bir webinar gerçekleştirdik.</p>
-          <ul class="event-meta">
-            <li class="done">Gerçekleştirildi</li>
-            <li>18 Ekim 2026</li>
-            <li>Zoom</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="wrap shortcuts"><a class="btn-ghost" href="#online-terapi">Online terapi nasıl işliyor? →</a><a class="btn-ghost" href="#iletisim">Randevu talep et →</a></div>
-</section>
-
-<!-- ================= BLOG ================= -->
-<section class="page-section" id="blog">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Blog</span>
-      <h2>Yazılar</h2>
-    </div>
-    <div class="blog-empty">
-      <h3>Yakında burada</h3>
-      <p>Ruh sağlığı, terapi süreci ve günlük yaşamla ilgili yazılar bu bölümde yayınlanacak.</p>
-    </div>
-  </div>
-  <div class="wrap shortcuts"><a class="btn-ghost" href="#online-terapi">Online terapi nasıl işliyor? →</a><a class="btn-ghost" href="#calisma-alanlarim">Çalışma alanları →</a></div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section class="section-alt page-section" id="iletisim">
-  <div class="wrap">
-    <div class="contact-grid">
-      <div>
-        <span class="eyebrow">İletişim</span>
-        <h2 style="font-size:clamp(26px,3vw,34px); font-weight:400;">Randevu almak veya sormak istediğiniz bir şey için yazın.</h2>
-        <a href="https://wa.me/905050251472" target="_blank" rel="noopener" class="btn-primary" style="display:inline-block; margin:22px 0 8px;">WhatsApp'tan Hemen Yaz</a>
-        <p class="form-note" style="margin-bottom:22px;">En hızlı geri dönüş için WhatsApp'ı tercih edebilirsiniz. Ya da aşağıdaki formu doldurun.</p>
-        <div class="contact-list">
-          <div class="contact-row">
-            <span class="label">WhatsApp</span>
-            <a class="value" href="https://wa.me/905050251472" target="_blank" rel="noopener">+90 505 025 14 72</a>
-          </div>
-          <div class="contact-row">
-            <span class="label">E-posta</span>
-            <a class="value" href="mailto:info@esnayiibrahimli.com">info@esnayiibrahimli.com</a>
-          </div>
-          <div class="contact-row">
-            <span class="label">Konum</span>
-            <span class="value">Almanya merkezli · Online</span>
-          </div>
-        </div>
-      </div>
-      <div class="contact-note">
-        <strong>Kimlerle çalışıyorum?</strong>
-        Çalışmalarımı online olarak Türkiye'den ve tüm dünyada yaşayan, anadilinde terapi almak isteyen 18-60 yaş arası bireylerle sürdürüyorum.
-      </div>
-    </div>
-
-    <div class="contact-form-wrap">
-      <h3>Başvuru Formu</h3>
-      <p class="form-note" style="margin-top:-10px; margin-bottom:24px;">En kısa sürede talebinizle ilgili geri dönüş sağlanacaktır.</p>
-      <p class="form-note">Ad soyad ve e-posta zorunludur. Mesajınıza hassas sağlık bilgileri eklemeyin. <a href="#kvkk">Aydınlatma metni</a></p>
-      <form method="post" action="/api/contact" id="contactForm" class="contact-form" novalidate>
-        <div class="form-row">
-          <label for="cf-name">Ad Soyad</label>
-          <input type="text" id="cf-name" name="name" required minlength="2" maxlength="200" autocomplete="name">
-        </div>
-        <div class="form-row">
-          <label for="cf-email">E-posta</label>
-          <input type="email" id="cf-email" name="email" required maxlength="320" autocomplete="email">
-        </div>
-        <div class="form-row">
-          <label for="cf-phone">Telefon (opsiyonel)</label>
-          <input type="tel" id="cf-phone" name="phone" maxlength="50" autocomplete="tel">
-        </div>
-        <div class="form-row">
-          <label for="cf-message">Mesajınız (opsiyonel)</label>
-          <textarea id="cf-message" name="message" rows="5" maxlength="5000"></textarea>
-        </div>
-        <div class="hp-field" aria-hidden="true">
-          <label for="cf-website">Web siteniz</label>
-          <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="cf-turnstile" data-size="flexible" data-sitekey="0x4AAAAAAGkUBmtQsuzB8ZyA" data-theme="light"></div>
-        <button type="submit" class="btn-primary">Gönder</button>
-        <p class="form-note">Form bilgileriniz doğrudan tarafıma iletilir; ayrı bir e-posta uygulaması açılmaz.</p>
-      </form>
-      <p id="cf-status" role="status" tabindex="-1" class="form-status" hidden></p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= KVKK ================= -->
-<section class="page-section" id="kvkk">
-  <div class="wrap" style="max-width:760px;">
-    <span class="eyebrow">KVKK Aydınlatma Metni</span>
-    <div class="legal-text" style="margin-top:8px;">
-      <h3 style="text-align:left; margin-top:32px;">Veri Sorumlusu</h3>
-      <p>Bu internet sitesi üzerinden paylaşılan kişisel verileriniz, veri sorumlusu sıfatıyla Esnayi İbrahimli Şüküroğlu tarafından 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında işlenmektedir.</p>
-      <p>İletişim: <a href="mailto:info@esnayiibrahimli.com" style="color:var(--accent-deep); text-decoration:underline;">info@esnayiibrahimli.com</a></p>
-
-      <h3 style="text-align:left; margin-top:32px;">İşlenen Kişisel Veriler</h3>
-      <p>Web sitesi üzerinden benimle iletişime geçmeniz halinde ad-soyad, e-posta adresi, telefon numarası ve tarafınızca iletilen mesaj içeriği gibi kişisel verileriniz işlenebilir.</p>
-      <p>İletişim formu, ayrı bir e-posta uygulaması açmadan doğrudan site üzerinden gönderilir. Form bilgileriniz, sitenin barındırıldığı Cloudflare altyapısı üzerinden işlenip e-posta gönderim hizmeti sağlayan Brevo aracılığıyla tarafıma e-posta olarak iletilir; bilgileriniz ayrı bir veri tabanında saklanmaz. Spam ve kötüye kullanımı önlemek amacıyla form gönderimleri Cloudflare Turnstile ile doğrulanır; bu doğrulama sırasında IP adresiniz gibi teknik veriler Cloudflare tarafından işlenebilir.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin İşlenme Amaçları</h3>
-      <p>Kişisel verileriniz;</p>
-      <ul style="color:var(--text-muted); margin:-8px 0 16px; padding-left:20px; line-height:1.8;">
-        <li>iletişim talebinizin yanıtlanması,</li>
-        <li>görüşme veya bilgi talebinizin değerlendirilmesi,</li>
-        <li>tarafınızla gerekli iletişimin yürütülmesi</li>
-      </ul>
-      <p>amaçlarıyla sınırlı olarak işlenmektedir.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin Toplanma Yöntemi ve Hukuki Sebebi</h3>
-      <p>Kişisel verileriniz; iletişim formu, e-posta, telefon veya WhatsApp aracılığıyla elektronik ortamda ve doğrudan tarafınızca iletilmektedir.</p>
-      <p>Verileriniz, KVKK'nın 5. maddesinde belirtilen kişisel veri işleme şartları kapsamında, iletişim talebinizin yanıtlanması ve gerekli iletişimin yürütülmesi amacıyla işlenmektedir.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Kişisel Verilerin Aktarılması</h3>
-      <p>Kişisel verileriniz, yasal bir zorunluluk bulunmadıkça üçüncü kişilerle paylaşılmaz.</p>
-      <p>İletişim formu üzerinden ilettiğiniz bilgiler; e-posta gönderimini sağlamak amacıyla Brevo (Sendinblue S.A.) hizmetine, spam koruması amacıyla ise yalnızca doğrulama jetonu ve IP adresi gibi teknik veriler Cloudflare, Inc. hizmetine aktarılır. Bu hizmet sağlayıcılar, yalnızca belirtilen teknik amaçlarla ve tarafımca verilen talimatlar doğrultusunda veri işleyen (veri işleyen sıfatıyla hareket eden) hizmet sağlayıcılardır.</p>
-      <p>WhatsApp, e-posta veya diğer üçüncü taraf iletişim hizmetlerinin kullanılması halinde, ilgili hizmet sağlayıcılarının kendi gizlilik ve veri işleme politikaları geçerli olabilir.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Saklama Süresi</h3>
-      <p>Kişisel verileriniz, işlenme amaçlarının gerektirdiği süre boyunca ve ilgili mevzuat kapsamında gerekli olduğu ölçüde saklanır. İşlenmesini gerektiren sebeplerin ortadan kalkması halinde silinir, yok edilir veya anonim hale getirilir.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Haklarınız</h3>
-      <p>KVKK'nın 11. maddesi kapsamında kişisel verilerinizin işlenip işlenmediğini öğrenme, kişisel verileriniz hakkında bilgi talep etme, düzeltilmesini veya silinmesini isteme ve Kanun kapsamında sahip olduğunuz diğer hakları kullanabilirsiniz.</p>
-      <p>Bu kapsamdaki taleplerinizi <a href="mailto:info@esnayiibrahimli.com" style="color:var(--accent-deep); text-decoration:underline;">info@esnayiibrahimli.com</a> adresine iletebilirsiniz.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Üçüncü Taraf Bağlantıları</h3>
-      <p>Web sitesinde WhatsApp, Instagram ve LinkedIn gibi üçüncü taraf platformlara yönlendiren bağlantılar bulunabilir. Bu bağlantılar üzerinden ilgili platformlara geçiş yapılması halinde, söz konusu platformların kendi gizlilik politikaları geçerlidir.</p>
-
-      <p style="margin-top:32px; font-size:13px; color:var(--text-faint);">Son güncelleme: Aralık 2026</p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= IMPRESSUM ================= -->
-<section class="page-section" id="impressum">
-  <div class="wrap" style="max-width:760px;">
-    <span class="eyebrow">Impressum</span>
-    <div class="legal-text" style="margin-top:8px;">
-      <h3 style="text-align:left; margin-top:32px;">Angaben gemäß § 5 TMG</h3>
-      <p>Esnayi İbrahimli Şüküroğlu<br>
-      Klinik Psikolog / Psikoterapist<br>
-      Türkiye</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Kontakt / İletişim</h3>
-      <p>Tel: <a href="https://wa.me/905050251472" target="_blank" rel="noopener" style="color:var(--accent-deep); text-decoration:underline;">+90 505 025 14 72</a><br>
-      E-Mail: <a href="mailto:info@esnayiibrahimli.com" style="color:var(--accent-deep); text-decoration:underline;">info@esnayiibrahimli.com</a></p>
-
-      <h3 style="text-align:left; margin-top:32px;">Berufsbezeichnung / Meslek Unvanı</h3>
-      <p>Klinik Psikolog (Türkiye)<br>
-      Yüksek Lisans: Üsküdar Üniversitesi, İstanbul (Türkiye)</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Haftungshinweis / Sorumluluk Reddi</h3>
-      <p>Bu web sitesinin içerikleri özenle hazırlanmıştır. Ancak içeriklerin doğruluğu, eksiksizliği ve güncelliği konusunda herhangi bir garanti verilmemektedir.</p>
-
-      <h3 style="text-align:left; margin-top:32px;">Urheberrecht / Telif Hakkı</h3>
-      <p>Bu sitede yer alan içerik ve eserler telif hakkı ile korunmaktadır. © 2026 Esnayi İbrahimli Şüküroğlu. Tüm hakları saklıdır.</p>
-
-      <p style="margin-top:32px; font-size:13px; color:var(--text-faint);">Son güncelleme: Ağustos 2026</p>
-    </div>
-  </div>
-</section>
-
 </main>
 <footer>
   <div class="wrap footer-grid">
@@ -714,13 +284,14 @@ document.addEventListener('click', function (event) {
     </div>
     <div class="footer-links">
       <div class="footer-heading">Sayfalar</div>
-      <a href="#ana-sayfa">Ana Sayfa</a>
-      <a href="#hakkimda">Hakkımda</a>
-      <a href="#online-terapi">Online Terapi</a>
-      <a href="#calisma-alanlarim">Çalışma Alanlarım</a>
-      <a href="#hizmetler">Hizmetler</a>
-      <a href="#blog">Blog</a>
-      <a href="#iletisim">İletişim</a>
+      <a aria-current="page" href="/">Ana Sayfa</a>
+      <a href="/hakkimda/">Hakkımda</a>
+      <a href="/online-terapi/">Online Terapi</a>
+      <a href="/calisma-alanlarim/">Çalışma Alanlarım</a>
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/sik-sorulan-sorular/">Sık sorulan sorular</a>
+      <a href="/blog/">Blog</a>
+      <a href="/iletisim/">İletişim</a>
     </div>
     <div class="footer-links">
       <div class="footer-heading">İletişim</div>
@@ -731,8 +302,8 @@ document.addEventListener('click', function (event) {
   <div class="wrap footer-bottom">
     <div class="fcopy">&copy; <span id="year"></span> Esnayi İbrahimli Şüküroğlu. Tüm hakları saklıdır.</div>
     <div style="display:flex; gap:20px;">
-      <a href="#impressum" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Impressum</a>
-      <a href="#kvkk" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">KVKK Aydınlatma Metni</a>
+      <a href="/impressum/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">Impressum</a>
+      <a href="/kvkk/" class="fcopy" style="text-decoration:underline; text-underline-offset:3px;">KVKK Aydınlatma Metni</a>
     </div>
   </div>
 </footer>
@@ -744,125 +315,6 @@ document.addEventListener('click', function (event) {
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  /* ---------- contact form ---------- */
-  const contactForm = document.getElementById('contactForm');
-  if(contactForm){
-    const cfSubmitBtn = contactForm.querySelector('button[type="submit"]');
-    const cfStatus = document.getElementById('cf-status');
-    const cfLoadedAt = Date.now();
-    let cfSubmitting = false;
-    let cfConversionFired = false;
-
-    const CF_ERROR_MESSAGES = {
-      invalid_name: 'Lütfen adınızı ve soyadınızı eksiksiz girin.',
-      invalid_email: 'Lütfen geçerli bir e-posta adresi girin.',
-      invalid_phone: 'Girilen telefon numarası çok uzun görünüyor.',
-      invalid_message: 'Mesajınız en fazla 5000 karakter olabilir.',
-      captcha_missing: 'Doğrulama kutucuğunun yüklenmesini bekleyip tekrar deneyin.',
-      captcha_failed: 'Robot doğrulaması başarısız oldu. Lütfen tekrar deneyin.',
-      send_failed: 'Mesajınız gönderilemedi.',
-      server_error: 'Beklenmeyen bir sunucu hatası oluştu.'
-    };
-
-    function cfShowStatus(kind, text){
-      cfStatus.hidden = false;
-      cfStatus.className = 'form-status ' + kind;
-      cfStatus.textContent = text;
-      if (!contactForm.querySelector('[aria-invalid]')) cfStatus.focus();
-    }
-
-    function cfResetTurnstile(){
-      if (window.turnstile && typeof window.turnstile.reset === 'function') {
-        try { window.turnstile.reset(); } catch(err){ /* no-op */ }
-      }
-    }
-
-    contactForm.addEventListener('input', ({target}) => {
-      if (!target.hasAttribute('aria-invalid')) return;
-      target.removeAttribute('aria-invalid');
-      target.removeAttribute('aria-describedby');
-      cfStatus.hidden = true;
-    });
-
-    contactForm.addEventListener('submit', function(e){
-      e.preventDefault();
-      if (cfSubmitting) return;
-
-      const name = document.getElementById('cf-name').value.trim();
-      const email = document.getElementById('cf-email').value.trim();
-      const phone = document.getElementById('cf-phone').value.trim();
-      const message = document.getElementById('cf-message').value.trim();
-      const website = document.getElementById('cf-website').value; // honeypot, should stay empty
-      const turnstileField = contactForm.querySelector('[name="cf-turnstile-response"]');
-      const turnstileToken = turnstileField ? turnstileField.value : '';
-
-      cfStatus.hidden = true;
-
-      const invalid = name.length < 2 ? 'name' :
-        (!email || !contactForm.elements.email.validity.valid || !/^[^@\s]+@[^@\s]+[.][^@\s]+$/.test(email)) ? 'email' : null;
-      contactForm.querySelectorAll('[aria-invalid]').forEach(field => {
-        field.removeAttribute('aria-invalid');
-        field.removeAttribute('aria-describedby');
-      });
-      if(invalid){
-        const field = contactForm.elements[invalid];
-        field.setAttribute('aria-invalid','true');
-        field.setAttribute('aria-describedby','cf-status');
-        cfShowStatus('error', CF_ERROR_MESSAGES['invalid_' + invalid]);
-        field.focus();
-        return;
-      }
-      if(!turnstileToken){
-        cfShowStatus('error', CF_ERROR_MESSAGES.captcha_missing);
-        return;
-      }
-
-      cfSubmitting = true;
-      cfSubmitBtn.disabled = true;
-      const cfOriginalLabel = cfSubmitBtn.textContent;
-      cfSubmitBtn.textContent = 'Gönderiliyor…';
-
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 25000);
-      fetch('/api/contact', {
-        signal: controller.signal,
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, phone, message, website, ts: cfLoadedAt, turnstileToken })
-      })
-      .then(function(res){
-        return res.json().catch(function(){ return {}; }).then(function(payload){
-          return { httpOk: res.ok, payload: payload };
-        });
-      })
-      .then(function(result){
-        if(result.httpOk && result.payload && result.payload.ok){
-          contactForm.reset();
-          contactForm.hidden = true;
-          cfShowStatus('success', 'Randevu talebiniz iletildi. En kısa sürede sizinle iletişime geçeceğim.');
-          if(!cfConversionFired){
-            cfConversionFired = true;
-            gtag_report_conversion();
-          }
-          return;
-        }
-        const code = result.payload && result.payload.error;
-        cfSubmitting = false;
-        cfSubmitBtn.disabled = false;
-        cfSubmitBtn.textContent = cfOriginalLabel;
-        cfResetTurnstile();
-        cfShowStatus('error', (code && CF_ERROR_MESSAGES[code]) || 'Mesajınız gönderilemedi. Lütfen tekrar deneyin.');
-      })
-      .catch(function(){
-        cfSubmitting = false;
-        cfSubmitBtn.disabled = false;
-        cfSubmitBtn.textContent = cfOriginalLabel;
-        cfResetTurnstile();
-        cfShowStatus('error', 'Bağlantı sorunu nedeniyle gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp / e-posta ile ulaşın.');
-      }).finally(() => clearTimeout(timeout));
-    });
-  }
 </script>
-
 </body>
 </html>
